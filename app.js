@@ -1,4 +1,6 @@
 const $=id=>document.getElementById(id), cache={};
+const DATE_IMAGE_EXTENSIONS=['jpg','jpeg','png','webp','gif','avif','svg'];
+const dateAssetPath=(k,suffix,ext)=>`assets/${k.slice(0,4)}/${k.slice(5,7)}/${k}${suffix}.${ext}`;
 let years=[],data,m=0;
 const names=[...Array(12)].map((_,i)=>new Date(2026,i).toLocaleString('en',{month:'long'}));
 async function load(y){if(!cache[y]){const r=await fetch(`data/${y}.json`);if(!r.ok)throw Error();cache[y]=await r.json()}data=cache[y];$('year').value=y}
@@ -21,7 +23,7 @@ function render(){
   const top=d.yellow||d.festivals.some(f=>f.category!=='Observance'&&f.category!=='Public holiday'&&f.category!=='Other'&&f.category!=='Religious observance'),ev=d.festivals.map(f=>f.short||f.name).join('<br>');
   b.className=[d.festivals.some(f=>f.place)&&'place',d.nakshatra&&(d.nakshatra+', '+d.tithi).split(', ').length>3&&'full',d.red&&'red',d.yellow&&'yellow',top&&ev&&'top',k===t&&'today'].filter(Boolean).join(' ');
   b.innerHTML=`${d.moon?`<span class="moon">${d.moon}</span>`:''}${d.red&&dow?'<span class="bank">ബാങ്ക് അവധി</span>':''}${top?`<span class="ev">${ev}</span>`:''}<strong>${n}</strong><span class="over">${top?sat:ev||sat}</span>${d.malayalamDate===1?`<span class="start">${MN[d.malayalamMonth]||d.malayalamMonth}</span>`:''}<span class="low"><b>${d.malayalamDate}</b><span>${d.nakshatra?d.nakshatra.replace(', ','<br>')+'<br>'+d.tithi.replace(', ','<br>'):''}</span>${d.saka&&!d.nazhika?`<i class="sh">${d.saka}<br><em>${d.hijri??""}</em></i>`:''}${d.nazhika?`<i>${d.nazhika.join(' <br>').replaceAll(' · ',' <br>')}</i><i class="sh">${d.saka}<br><em>${d.hijri??""}</em></i>`:''}</span>`;
-  if(d.bg){b.classList.add('pic');b.style.backgroundImage=`linear-gradient(#000b,#0003 40%,#0003 55%,#000d),url(${d.bg})`}
+  setCellBackground(b,k,d.bg);
   b.onclick=()=>open(k);return b}));
  $('mev').replaceChildren(...D.filter(([,d])=>d.festivals.length).map(([k,d])=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=`${+k.slice(8)} · ${d.festivals.map(f=>f.name).join(', ')}`;b.onclick=()=>open(k);li.append(b);return li}));
 }
@@ -32,13 +34,29 @@ async function go(y,i){
  if(!years.includes(y))return $('msg').textContent=`The ${y} calendar is not available yet.`;
  await load(y);m=i;render()
 }
+function addDateImage(k){
+ const info=$('info'),image=new Image();let i=0;
+ image.alt=`Image for ${k}`;image.className='date-image';
+ image.onload=()=>{if(info.dataset.date===k)info.append(image)};
+ image.onerror=()=>{if(++i<DATE_IMAGE_EXTENSIONS.length)image.src=dateAssetPath(k,'',DATE_IMAGE_EXTENSIONS[i])};
+ image.src=dateAssetPath(k,'',DATE_IMAGE_EXTENSIONS[i]);
+}
+function setCellBackground(button,k,fallback){
+ const sources=[dateAssetPath(k,'-bg','jpg'),fallback].filter((src,i,list)=>src&&list.indexOf(src)===i);
+ if(!sources.length)return;
+ let i=0;const image=new Image();
+ image.onload=()=>{button.classList.add('pic');button.style.backgroundImage=`linear-gradient(#000b,#0003 40%,#0003 55%,#000d),url("${sources[i]}")`};
+ image.onerror=()=>{if(++i<sources.length)image.src=sources[i]};
+ image.src=sources[0];
+}
 async function open(k){
  await go(+k.slice(0,4),+k.slice(5,7)-1);
  const M=data.months[m],d=M.days[k];if(!d)return;
-  $('info').innerHTML=`<h2>${k} (${d.weekday})</h2><p>${d.malayalamMonth} ${d.malayalamDate}, കൊല്ലവർഷം ${d.malayalamYear}</p>
+  $('info').dataset.date=k;$('info').innerHTML=`<h2>${k} (${d.weekday})</h2><p>${d.malayalamMonth} ${d.malayalamDate}, കൊല്ലവർഷം ${d.malayalamYear}</p>
  ${d.festivals.map(f=>`<p><b>${f.name}</b>${f.place?`<br>സ്ഥലം: ${f.place}`:''}</p>`).join('')}
  ${d.nakshatra?`<p>നക്ഷത്രം: ${d.nakshatra} ${d.nazhika?' ('+d.nazhika[0]+')':''}<br>തിഥി: ${d.tithi} ${d.nazhika?' ('+d.nazhika[1]+')':''}<br>ശക തീയതി: ${d.saka}${d.hijri?` · ഹിജ്റ തീയതി: ${d.hijri}`:""}</p>`:''}
  <button id="share">Copy link</button>`;
+  addDateImage(k);
  $('share').onclick=e=>navigator.clipboard.writeText(location.href).then(()=>e.target.textContent='Link copied');
  if(d.poster){const p=new Image();p.src=data.posters[d.poster];p.alt='Festival poster';p.style.width='100%';$('info').append(p)}
  history.replaceState(null,'','#date='+k);if(!$('dlg').open)$('dlg').showModal()

@@ -1,5 +1,5 @@
 body{margin:0 auto;max-width:1000px;padding:6px;background:#f7efd8;color:#111;font-family:'Noto Sans Malayalam',sans-serif;color-scheme:light}
-header{text-align:center;color:#fff;background:#8d1028;border:6px double #e7b535;padding:8px}h1{color:#ffd91a;margin:0;font-size:clamp(26px,8vw,56px)}header h2,header p{margin:0}
+header{text-align:center;color:#fff;background:#8d1028 url("assets/header.png") center/cover no-repeat;border:6px double #e7b535;padding:8px}h1{color:#ffd91a;margin:0;font-size:clamp(26px,8vw,56px)}header h2,header p{margin:0}header h1,header h2,header p{text-shadow:0 1px 3px rgba(0,0,0,.55)}
 nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:8px 0}button,select,input{font:inherit}
 #scroll{overflow-x:auto}main{container-type:inline-size;background:#cfe6f5;}main{min-width:0}#scroll{touch-action:pan-y pinch-zoom}
 #title{display:flex;align-items:stretch;margin:0;background:#fff;font-size:1.5cqw;line-height:1.5}#title span{display:flex;align-items:center;justify-content:center;padding:.4cqw 1cqw}
@@ -16,6 +16,7 @@ strong{position:absolute;left:0;right:0;top:1.6cqw;font:900 8.2cqw/1 'Arial Blac
 .low{display:flex;align-items:center;gap:.3cqw;left:.4cqw;right:.4cqw;bottom:.3cqw;font-size:1.12cqw;font-weight:700;line-height:1.35;text-align:left}.low>b{font:bold 2.4cqw Arial,sans-serif;color:#8d1028}.low i{font-style:normal;text-align:right;white-space:nowrap;font-size:1cqw}.low i:first-of-type{margin-left:auto}.low .sh{font-size:1.2cqw}em{font-style:normal;color:#08683a}
 #cells .today{outline:2px dashed #06c}#cells button:focus-visible{outline:3px solid #8d1028}
 dialog{width:min(92vw,420px);border:3px solid #8d1028;font-family:inherit}#results{list-style:none;padding:0}#results button{width:100%;text-align:left}
+#info .date-image{display:block;max-width:100%;height:auto;margin:12px auto 0}
 @media(max-width:600px){body{padding:1px}}
 #scroll{overflow:hidden}main{transform-origin:0 0}
 #mev{padding:0;list-style:none}#mev button{width:100%;text-align:left;margin-bottom:3px}.top .moon{top:4.6cqw}

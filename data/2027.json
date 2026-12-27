@@ -883,8 +883,7 @@
             "19⅛"
           ],
           "saka": 29,
-          "calculated": true,
-          "poster": "theyyam"
+          "calculated": true
         },
         "2027-02-19": {
           "weekday": "Friday",
@@ -1273,7 +1272,7 @@
           ],
           "saka": 16,
           "calculated": true,
-          "bg": "assets/2027-03-07.jpg"
+          "bg": "assets/2027/03/2027-03-07-bg.jpg"
         },
         "2027-03-08": {
           "weekday": "Monday",
@@ -1875,8 +1874,7 @@
             "51⅛"
           ],
           "saka": 12,
-          "calculated": true,
-          "poster": "theyyam"
+          "calculated": true
         },
         "2027-04-03": {
           "weekday": "Saturday",
@@ -1902,8 +1900,7 @@
             "55⅛"
           ],
           "saka": 13,
-          "calculated": true,
-          "poster": "theyyam"
+          "calculated": true
         },
         "2027-04-04": {
           "weekday": "Sunday",
@@ -1929,8 +1926,7 @@
             "57½"
           ],
           "saka": 14,
-          "calculated": true,
-          "poster": "theyyam"
+          "calculated": true
         },
         "2027-04-05": {
           "weekday": "Monday",
@@ -7387,8 +7383,5 @@
         }
       }
     }
-  ],
-  "posters": {
-    "theyyam": "assets/theyyam-poster.jpg"
-  }
+  ]
 }
