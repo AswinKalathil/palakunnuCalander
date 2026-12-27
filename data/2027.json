@@ -169,7 +169,7 @@
           "red": true,
           "moon": "",
           "saka": 19,
-          "hijri": 1
+          "hijri": 30
         },
         "2027-01-10": {
           "weekday": "Sunday",
@@ -184,7 +184,7 @@
           "red": true,
           "moon": "",
           "saka": 20,
-          "hijri": 2
+          "hijri": 1
         },
         "2027-01-11": {
           "weekday": "Monday",
@@ -199,7 +199,7 @@
           "red": false,
           "moon": "",
           "saka": 21,
-          "hijri": 3
+          "hijri": 2
         },
         "2027-01-12": {
           "weekday": "Tuesday",
@@ -207,14 +207,14 @@
           "malayalamDate": 27,
           "malayalamYear": 1202,
           "nakshatra": "ചതയം",
-          "tithi": "ചതുർത്ഥി",
+          "tithi": "ചതുർത്ഥി", 
           "festivals": [],
           "verificationStatus": "pending",
           "yellow": false,
           "red": false,
           "moon": "",
           "saka": 22,
-          "hijri": 4
+          "hijri": 3
         },
         "2027-01-13": {
           "weekday": "Wednesday",
@@ -229,7 +229,7 @@
           "red": false,
           "moon": "",
           "saka": 23,
-          "hijri": 5
+          "hijri": 4
         },
         "2027-01-14": {
           "weekday": "Thursday",
@@ -250,7 +250,7 @@
           "red": false,
           "moon": "",
           "saka": 24,
-          "hijri": 6
+          "hijri": 5
         },
         "2027-01-15": {
           "weekday": "Friday",
@@ -265,7 +265,7 @@
           "red": false,
           "moon": "",
           "saka": 25,
-          "hijri": 7
+          "hijri": 6
         },
         "2027-01-16": {
           "weekday": "Saturday",
@@ -280,7 +280,7 @@
           "red": false,
           "moon": "",
           "saka": 26,
-          "hijri": 8
+          "hijri": 7
         },
         "2027-01-17": {
           "weekday": "Sunday",
@@ -295,7 +295,7 @@
           "red": true,
           "moon": "",
           "saka": 27,
-          "hijri": 9
+          "hijri": 8
         },
         "2027-01-18": {
           "weekday": "Monday",
@@ -310,7 +310,7 @@
           "red": false,
           "moon": "",
           "saka": 28,
-          "hijri": 10
+          "hijri": 9
         },
         "2027-01-19": {
           "weekday": "Tuesday",
@@ -325,7 +325,7 @@
           "red": false,
           "moon": "",
           "saka": 29,
-          "hijri": 11
+          "hijri": 10
         },
         "2027-01-20": {
           "weekday": "Wednesday",
@@ -340,7 +340,7 @@
           "red": false,
           "moon": "",
           "saka": 30,
-          "hijri": 12
+          "hijri": 11
         },
         "2027-01-21": {
           "weekday": "Thursday",
@@ -355,7 +355,7 @@
           "red": false,
           "moon": "",
           "saka": 1,
-          "hijri": 13
+          "hijri": 12
         },
         "2027-01-22": {
           "weekday": "Friday",
@@ -376,7 +376,7 @@
           "red": false,
           "moon": "○",
           "saka": 2,
-          "hijri": 14
+          "hijri": 13
         },
         "2027-01-23": {
           "weekday": "Saturday",
@@ -391,7 +391,7 @@
           "red": false,
           "moon": "",
           "saka": 3,
-          "hijri": 15
+          "hijri": 14
         },
         "2027-01-24": {
           "weekday": "Sunday",
@@ -406,7 +406,7 @@
           "red": true,
           "moon": "",
           "saka": 4,
-          "hijri": 16
+          "hijri": 15
         },
         "2027-01-25": {
           "weekday": "Monday",
@@ -421,7 +421,7 @@
           "red": false,
           "moon": "",
           "saka": 5,
-          "hijri": 17
+          "hijri": 16
         },
         "2027-01-26": {
           "weekday": "Tuesday",
@@ -442,7 +442,7 @@
           "red": true,
           "moon": "",
           "saka": 6,
-          "hijri": 18
+          "hijri": 17
         },
         "2027-01-27": {
           "weekday": "Wednesday",
@@ -457,7 +457,7 @@
           "red": false,
           "moon": "",
           "saka": 7,
-          "hijri": 19
+          "hijri": 18
         },
         "2027-01-28": {
           "weekday": "Thursday",
@@ -472,7 +472,7 @@
           "red": false,
           "moon": "",
           "saka": 8,
-          "hijri": 20
+          "hijri": 19
         },
         "2027-01-29": {
           "weekday": "Friday",
@@ -487,7 +487,7 @@
           "red": false,
           "moon": "",
           "saka": 9,
-          "hijri": 21
+          "hijri": 20
         },
         "2027-01-30": {
           "weekday": "Saturday",
@@ -502,7 +502,7 @@
           "red": false,
           "moon": "",
           "saka": 10,
-          "hijri": 22
+          "hijri": 21
         },
         "2027-01-31": {
           "weekday": "Sunday",
@@ -517,7 +517,7 @@
           "red": true,
           "moon": "",
           "saka": 11,
-          "hijri": 23
+          "hijri": 22
         }
       }
     },
@@ -541,7 +541,8 @@
             "4½"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-02-02": {
           "weekday": "Tuesday",
@@ -560,7 +561,8 @@
             "10⅝"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-02-03": {
           "weekday": "Wednesday",
@@ -579,7 +581,8 @@
             "17⅜"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-02-04": {
           "weekday": "Thursday",
@@ -598,7 +601,8 @@
             "24"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-02-05": {
           "weekday": "Friday",
@@ -623,7 +627,8 @@
             "30½"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-02-06": {
           "weekday": "Saturday",
@@ -642,7 +647,8 @@
             "36⅜"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-02-07": {
           "weekday": "Sunday",
@@ -661,7 +667,8 @@
             "41⅜"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-02-08": {
           "weekday": "Monday",
@@ -680,7 +687,8 @@
             "45½"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-02-09": {
           "weekday": "Tuesday",
@@ -699,7 +707,8 @@
             "48⅝"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-02-10": {
           "weekday": "Wednesday",
@@ -718,7 +727,8 @@
             "50½"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-02-11": {
           "weekday": "Thursday",
@@ -737,7 +747,8 @@
             "51⅛"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-02-12": {
           "weekday": "Friday",
@@ -756,7 +767,8 @@
             "50¼"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-02-13": {
           "weekday": "Saturday",
@@ -781,7 +793,8 @@
             "48⅛"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-02-14": {
           "weekday": "Sunday",
@@ -800,7 +813,8 @@
             "44½"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-02-15": {
           "weekday": "Monday",
@@ -819,7 +833,8 @@
             "39¾"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-02-16": {
           "weekday": "Tuesday",
@@ -838,7 +853,8 @@
             "33¾"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-02-17": {
           "weekday": "Wednesday",
@@ -857,7 +873,8 @@
             "26¾"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-02-18": {
           "weekday": "Thursday",
@@ -883,7 +900,8 @@
             "19⅛"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-02-19": {
           "weekday": "Friday",
@@ -902,7 +920,8 @@
             "11"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-02-20": {
           "weekday": "Saturday",
@@ -927,7 +946,8 @@
             "3 · 55⅛"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-02-21": {
           "weekday": "Sunday",
@@ -946,7 +966,8 @@
             "48⅛"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-02-22": {
           "weekday": "Monday",
@@ -965,7 +986,8 @@
             "42⅛"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-02-23": {
           "weekday": "Tuesday",
@@ -984,7 +1006,8 @@
             "37½"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-02-24": {
           "weekday": "Wednesday",
@@ -1003,7 +1026,8 @@
             "34¾"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-02-25": {
           "weekday": "Thursday",
@@ -1028,7 +1052,8 @@
             "33¾"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-02-26": {
           "weekday": "Friday",
@@ -1053,7 +1078,8 @@
             "34⅞"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-02-27": {
           "weekday": "Saturday",
@@ -1072,7 +1098,8 @@
             "37⅞"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-02-28": {
           "weekday": "Sunday",
@@ -1097,7 +1124,8 @@
             "42½"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         }
       }
     },
@@ -1121,7 +1149,8 @@
             "48⅜"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-03-02": {
           "weekday": "Tuesday",
@@ -1146,7 +1175,8 @@
             "55"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-03-03": {
           "weekday": "Wednesday",
@@ -1171,7 +1201,8 @@
             "60"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-03-04": {
           "weekday": "Thursday",
@@ -1196,7 +1227,8 @@
             "1¾"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-03-05": {
           "weekday": "Friday",
@@ -1221,7 +1253,8 @@
             "8"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-03-06": {
           "weekday": "Saturday",
@@ -1246,7 +1279,8 @@
             "13⅜"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-03-07": {
           "weekday": "Sunday",
@@ -1272,7 +1306,8 @@
           ],
           "saka": 16,
           "calculated": true,
-          "bg": "assets/2027/03/2027-03-07-bg.jpg"
+          "bg": "assets/2027/03/2027-03-07-bg.jpg",
+          "hijri": 27
         },
         "2027-03-08": {
           "weekday": "Monday",
@@ -1297,7 +1332,8 @@
             "20¾"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-03-09": {
           "weekday": "Tuesday",
@@ -1316,7 +1352,8 @@
             "22½"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-03-10": {
           "weekday": "Wednesday",
@@ -1341,7 +1378,8 @@
             "23"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-03-11": {
           "weekday": "Thursday",
@@ -1360,7 +1398,8 @@
             "22⅜"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-03-12": {
           "weekday": "Friday",
@@ -1379,7 +1418,8 @@
             "20¾"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-03-13": {
           "weekday": "Saturday",
@@ -1398,7 +1438,8 @@
             "18⅛"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-03-14": {
           "weekday": "Sunday",
@@ -1423,7 +1464,8 @@
             "14¾"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-03-15": {
           "weekday": "Monday",
@@ -1448,7 +1490,8 @@
             "10⅝"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-03-16": {
           "weekday": "Tuesday",
@@ -1473,7 +1516,8 @@
             "5¾"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-03-17": {
           "weekday": "Wednesday",
@@ -1498,7 +1542,8 @@
             "0⅜ · 54⅜"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-03-18": {
           "weekday": "Thursday",
@@ -1523,7 +1568,8 @@
             "48⅛"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-03-19": {
           "weekday": "Friday",
@@ -1548,7 +1594,8 @@
             "41¾"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-03-20": {
           "weekday": "Saturday",
@@ -1573,7 +1620,8 @@
             "35½"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-03-21": {
           "weekday": "Sunday",
@@ -1598,7 +1646,8 @@
             "29½"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-03-22": {
           "weekday": "Monday",
@@ -1623,7 +1672,8 @@
             "24¼"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-03-23": {
           "weekday": "Tuesday",
@@ -1648,7 +1698,8 @@
             "19⅞"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-03-24": {
           "weekday": "Wednesday",
@@ -1667,7 +1718,8 @@
             "16¾"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-03-25": {
           "weekday": "Thursday",
@@ -1692,7 +1744,8 @@
             "15¼"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-03-26": {
           "weekday": "Friday",
@@ -1717,7 +1770,8 @@
             "15⅝"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-03-27": {
           "weekday": "Saturday",
@@ -1736,7 +1790,8 @@
             "17⅝"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-03-28": {
           "weekday": "Sunday",
@@ -1761,7 +1816,8 @@
             "21½"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-03-29": {
           "weekday": "Monday",
@@ -1780,7 +1836,8 @@
             "26¾"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-03-30": {
           "weekday": "Tuesday",
@@ -1799,7 +1856,8 @@
             "33"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-03-31": {
           "weekday": "Wednesday",
@@ -1818,7 +1876,8 @@
             "39⅝"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         }
       }
     },
@@ -1848,7 +1907,8 @@
             "45¾"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-04-02": {
           "weekday": "Friday",
@@ -1874,7 +1934,8 @@
             "51⅛"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-04-03": {
           "weekday": "Saturday",
@@ -1900,7 +1961,8 @@
             "55⅛"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-04-04": {
           "weekday": "Sunday",
@@ -1926,7 +1988,8 @@
             "57½"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-04-05": {
           "weekday": "Monday",
@@ -1945,7 +2008,8 @@
             "58¼"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-04-06": {
           "weekday": "Tuesday",
@@ -1964,7 +2028,8 @@
             "57⅜"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-04-07": {
           "weekday": "Wednesday",
@@ -1983,7 +2048,8 @@
             "55¼"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-04-08": {
           "weekday": "Thursday",
@@ -2002,7 +2068,8 @@
             "52"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-04-09": {
           "weekday": "Friday",
@@ -2021,7 +2088,8 @@
             "48"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-04-10": {
           "weekday": "Saturday",
@@ -2040,7 +2108,8 @@
             "43⅜"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-04-11": {
           "weekday": "Sunday",
@@ -2059,7 +2128,8 @@
             "38⅜"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-04-12": {
           "weekday": "Monday",
@@ -2078,7 +2148,8 @@
             "33⅛"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-04-13": {
           "weekday": "Tuesday",
@@ -2097,7 +2168,8 @@
             "27⅞"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-04-14": {
           "weekday": "Wednesday",
@@ -2122,7 +2194,8 @@
             "22¾"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-04-15": {
           "weekday": "Thursday",
@@ -2147,7 +2220,8 @@
             "17⅝"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-04-16": {
           "weekday": "Friday",
@@ -2166,7 +2240,8 @@
             "12¾"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-04-17": {
           "weekday": "Saturday",
@@ -2185,7 +2260,8 @@
             "8"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-04-18": {
           "weekday": "Sunday",
@@ -2204,7 +2280,8 @@
             "3⅝ · 59¾"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-04-19": {
           "weekday": "Monday",
@@ -2223,7 +2300,8 @@
             "56½"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-04-20": {
           "weekday": "Tuesday",
@@ -2248,7 +2326,8 @@
             "54¼"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-04-21": {
           "weekday": "Wednesday",
@@ -2267,7 +2346,8 @@
             "53⅛"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-04-22": {
           "weekday": "Thursday",
@@ -2286,7 +2366,8 @@
             "53½"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-04-23": {
           "weekday": "Friday",
@@ -2311,7 +2392,8 @@
             "55⅜"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-04-24": {
           "weekday": "Saturday",
@@ -2330,7 +2412,8 @@
             "58¾"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-04-25": {
           "weekday": "Sunday",
@@ -2349,7 +2432,8 @@
             "60"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-04-26": {
           "weekday": "Monday",
@@ -2368,7 +2452,8 @@
             "3½"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-04-27": {
           "weekday": "Tuesday",
@@ -2387,7 +2472,8 @@
             "9⅜"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-04-28": {
           "weekday": "Wednesday",
@@ -2406,7 +2492,8 @@
             "15⅞"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-04-29": {
           "weekday": "Thursday",
@@ -2425,7 +2512,8 @@
             "22⅛"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-04-30": {
           "weekday": "Friday",
@@ -2444,7 +2532,8 @@
             "27⅝"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         }
       }
     },
@@ -2474,7 +2563,8 @@
             "31⅞"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-05-02": {
           "weekday": "Sunday",
@@ -2493,7 +2583,8 @@
             "34¼"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-05-03": {
           "weekday": "Monday",
@@ -2512,7 +2603,8 @@
             "34⅞"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-05-04": {
           "weekday": "Tuesday",
@@ -2531,7 +2623,8 @@
             "33½"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-05-05": {
           "weekday": "Wednesday",
@@ -2550,7 +2643,8 @@
             "30⅜"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-05-06": {
           "weekday": "Thursday",
@@ -2575,7 +2669,8 @@
             "25⅞"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-05-07": {
           "weekday": "Friday",
@@ -2594,7 +2689,8 @@
             "20¼"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-05-08": {
           "weekday": "Saturday",
@@ -2613,7 +2709,8 @@
             "14"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-05-09": {
           "weekday": "Sunday",
@@ -2638,7 +2735,8 @@
             "7⅜"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-05-10": {
           "weekday": "Monday",
@@ -2657,7 +2755,8 @@
             "0¾ · 54¼"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-05-11": {
           "weekday": "Tuesday",
@@ -2676,7 +2775,8 @@
             "48¼"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-05-12": {
           "weekday": "Wednesday",
@@ -2695,7 +2795,8 @@
             "42¾"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-05-13": {
           "weekday": "Thursday",
@@ -2714,7 +2815,8 @@
             "38"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-05-14": {
           "weekday": "Friday",
@@ -2733,7 +2835,8 @@
             "33⅞"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-05-15": {
           "weekday": "Saturday",
@@ -2758,7 +2861,8 @@
             "30½"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-05-16": {
           "weekday": "Sunday",
@@ -2777,7 +2881,8 @@
             "27⅞"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-05-17": {
           "weekday": "Monday",
@@ -2802,7 +2907,8 @@
             "26"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-05-18": {
           "weekday": "Tuesday",
@@ -2821,7 +2927,8 @@
             "25"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-05-19": {
           "weekday": "Wednesday",
@@ -2840,7 +2947,8 @@
             "25"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-05-20": {
           "weekday": "Thursday",
@@ -2859,7 +2967,8 @@
             "26"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-05-21": {
           "weekday": "Friday",
@@ -2878,7 +2987,8 @@
             "28⅜"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-05-22": {
           "weekday": "Saturday",
@@ -2897,7 +3007,8 @@
             "31⅞"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-05-23": {
           "weekday": "Sunday",
@@ -2916,7 +3027,8 @@
             "36⅝"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-05-24": {
           "weekday": "Monday",
@@ -2935,7 +3047,8 @@
             "42⅜"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-05-25": {
           "weekday": "Tuesday",
@@ -2954,7 +3067,8 @@
             "48⅝"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-05-26": {
           "weekday": "Wednesday",
@@ -2973,7 +3087,8 @@
             "55⅛"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-05-27": {
           "weekday": "Thursday",
@@ -2992,7 +3107,8 @@
             "60"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-05-28": {
           "weekday": "Friday",
@@ -3011,7 +3127,8 @@
             "1"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-05-29": {
           "weekday": "Saturday",
@@ -3030,7 +3147,8 @@
             "5¾"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-05-30": {
           "weekday": "Sunday",
@@ -3049,7 +3167,8 @@
             "8⅞"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-05-31": {
           "weekday": "Monday",
@@ -3068,7 +3187,8 @@
             "10"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         }
       }
     },
@@ -3092,7 +3212,8 @@
             "9"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-06-02": {
           "weekday": "Wednesday",
@@ -3111,7 +3232,8 @@
             "6⅛"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-06-03": {
           "weekday": "Thursday",
@@ -3130,7 +3252,8 @@
             "1⅜ · 55⅛"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-06-04": {
           "weekday": "Friday",
@@ -3149,7 +3272,8 @@
             "47¾"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-06-05": {
           "weekday": "Saturday",
@@ -3168,7 +3292,8 @@
             "39¾"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-06-06": {
           "weekday": "Sunday",
@@ -3187,7 +3312,8 @@
             "31⅝"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-06-07": {
           "weekday": "Monday",
@@ -3206,7 +3332,8 @@
             "23½"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-06-08": {
           "weekday": "Tuesday",
@@ -3225,7 +3352,8 @@
             "15¾"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-06-09": {
           "weekday": "Wednesday",
@@ -3244,7 +3372,8 @@
             "8⅞"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-06-10": {
           "weekday": "Thursday",
@@ -3263,7 +3392,8 @@
             "2⅞ · 57⅞"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-06-11": {
           "weekday": "Friday",
@@ -3282,7 +3412,8 @@
             "54¼"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-06-12": {
           "weekday": "Saturday",
@@ -3301,7 +3432,8 @@
             "51⅝"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-06-13": {
           "weekday": "Sunday",
@@ -3320,7 +3452,8 @@
             "50⅜"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-06-14": {
           "weekday": "Monday",
@@ -3339,7 +3472,8 @@
             "50⅛"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-06-15": {
           "weekday": "Tuesday",
@@ -3364,7 +3498,8 @@
             "51⅛"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-06-16": {
           "weekday": "Wednesday",
@@ -3383,7 +3518,8 @@
             "53⅛"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-06-17": {
           "weekday": "Thursday",
@@ -3402,7 +3538,8 @@
             "56¼"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-06-18": {
           "weekday": "Friday",
@@ -3421,7 +3558,8 @@
             "60"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-06-19": {
           "weekday": "Saturday",
@@ -3440,7 +3578,8 @@
             "0⅜"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-06-20": {
           "weekday": "Sunday",
@@ -3459,7 +3598,8 @@
             "5⅜"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-06-21": {
           "weekday": "Monday",
@@ -3478,7 +3618,8 @@
             "11¼"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-06-22": {
           "weekday": "Tuesday",
@@ -3497,7 +3638,8 @@
             "17⅝"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-06-23": {
           "weekday": "Wednesday",
@@ -3516,7 +3658,8 @@
             "24"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-06-24": {
           "weekday": "Thursday",
@@ -3535,7 +3678,8 @@
             "30⅛"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-06-25": {
           "weekday": "Friday",
@@ -3554,7 +3698,8 @@
             "35½"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-06-26": {
           "weekday": "Saturday",
@@ -3573,7 +3718,8 @@
             "39⅜"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-06-27": {
           "weekday": "Sunday",
@@ -3592,7 +3738,8 @@
             "41⅝"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-06-28": {
           "weekday": "Monday",
@@ -3611,7 +3758,8 @@
             "41¾"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-06-29": {
           "weekday": "Tuesday",
@@ -3630,7 +3778,8 @@
             "39⅞"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-06-30": {
           "weekday": "Wednesday",
@@ -3649,7 +3798,8 @@
             "36"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         }
       }
     },
@@ -3673,7 +3823,8 @@
             "30¼"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-07-02": {
           "weekday": "Friday",
@@ -3692,7 +3843,8 @@
             "23⅛"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-07-03": {
           "weekday": "Saturday",
@@ -3711,7 +3863,8 @@
             "14⅞"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-07-04": {
           "weekday": "Sunday",
@@ -3730,7 +3883,8 @@
             "6 · 56¾"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-07-05": {
           "weekday": "Monday",
@@ -3749,7 +3903,8 @@
             "47¾"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-07-06": {
           "weekday": "Tuesday",
@@ -3768,7 +3923,8 @@
             "39⅛"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-07-07": {
           "weekday": "Wednesday",
@@ -3787,7 +3943,8 @@
             "31½"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-07-08": {
           "weekday": "Thursday",
@@ -3806,7 +3963,8 @@
             "24⅞"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-07-09": {
           "weekday": "Friday",
@@ -3825,7 +3983,8 @@
             "19¾"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-07-10": {
           "weekday": "Saturday",
@@ -3844,7 +4003,8 @@
             "16⅛"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-07-11": {
           "weekday": "Sunday",
@@ -3863,7 +4023,8 @@
             "14⅛"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-07-12": {
           "weekday": "Monday",
@@ -3882,7 +4043,8 @@
             "13¾"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-07-13": {
           "weekday": "Tuesday",
@@ -3901,7 +4063,8 @@
             "14⅞"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-07-14": {
           "weekday": "Wednesday",
@@ -3920,7 +4083,8 @@
             "17½"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-07-15": {
           "weekday": "Thursday",
@@ -3939,7 +4103,8 @@
             "21¼"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-07-16": {
           "weekday": "Friday",
@@ -3964,7 +4129,8 @@
             "26"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-07-17": {
           "weekday": "Saturday",
@@ -3983,7 +4149,8 @@
             "31½"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-07-18": {
           "weekday": "Sunday",
@@ -4002,7 +4169,8 @@
             "37⅝"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-07-19": {
           "weekday": "Monday",
@@ -4021,7 +4189,8 @@
             "44"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-07-20": {
           "weekday": "Tuesday",
@@ -4040,7 +4209,8 @@
             "50⅜"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-07-21": {
           "weekday": "Wednesday",
@@ -4059,7 +4229,8 @@
             "56⅜"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-07-22": {
           "weekday": "Thursday",
@@ -4078,7 +4249,8 @@
             "60"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-07-23": {
           "weekday": "Friday",
@@ -4097,7 +4269,8 @@
             "1¾"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-07-24": {
           "weekday": "Saturday",
@@ -4116,7 +4289,8 @@
             "6⅛"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-07-25": {
           "weekday": "Sunday",
@@ -4135,7 +4309,8 @@
             "9⅛"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-07-26": {
           "weekday": "Monday",
@@ -4154,7 +4329,8 @@
             "10⅜"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-07-27": {
           "weekday": "Tuesday",
@@ -4173,7 +4349,8 @@
             "9⅞"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-07-28": {
           "weekday": "Wednesday",
@@ -4192,7 +4369,8 @@
             "7½"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-07-29": {
           "weekday": "Thursday",
@@ -4211,7 +4389,8 @@
             "3¼ · 57⅜"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-07-30": {
           "weekday": "Friday",
@@ -4230,7 +4409,8 @@
             "50⅛"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-07-31": {
           "weekday": "Saturday",
@@ -4249,7 +4429,8 @@
             "41¾"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         }
       }
     },
@@ -4273,7 +4454,8 @@
             "32¾"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-08-02": {
           "weekday": "Monday",
@@ -4298,7 +4480,8 @@
             "23¼"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-08-03": {
           "weekday": "Tuesday",
@@ -4317,7 +4500,8 @@
             "14"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-08-04": {
           "weekday": "Wednesday",
@@ -4336,7 +4520,8 @@
             "5⅛ · 57¼"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-08-05": {
           "weekday": "Thursday",
@@ -4355,7 +4540,8 @@
             "50½"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-08-06": {
           "weekday": "Friday",
@@ -4374,7 +4560,8 @@
             "45¼"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-08-07": {
           "weekday": "Saturday",
@@ -4393,7 +4580,8 @@
             "41⅞"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-08-08": {
           "weekday": "Sunday",
@@ -4412,7 +4600,8 @@
             "40⅜"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-08-09": {
           "weekday": "Monday",
@@ -4431,7 +4620,8 @@
             "40¾"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-08-10": {
           "weekday": "Tuesday",
@@ -4450,7 +4640,8 @@
             "43"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-08-11": {
           "weekday": "Wednesday",
@@ -4469,7 +4660,8 @@
             "46¾"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-08-12": {
           "weekday": "Thursday",
@@ -4488,7 +4680,8 @@
             "51¾"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-08-13": {
           "weekday": "Friday",
@@ -4507,7 +4700,8 @@
             "57⅝"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-08-14": {
           "weekday": "Saturday",
@@ -4532,7 +4726,8 @@
             "60"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-08-15": {
           "weekday": "Sunday",
@@ -4557,7 +4752,8 @@
             "4"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-08-16": {
           "weekday": "Monday",
@@ -4576,7 +4772,8 @@
             "10½"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-08-17": {
           "weekday": "Tuesday",
@@ -4601,7 +4798,8 @@
             "16⅝"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-08-18": {
           "weekday": "Wednesday",
@@ -4620,7 +4818,8 @@
             "22⅜"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-08-19": {
           "weekday": "Thursday",
@@ -4639,7 +4838,8 @@
             "27⅜"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-08-20": {
           "weekday": "Friday",
@@ -4664,7 +4864,8 @@
             "31½"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-08-21": {
           "weekday": "Saturday",
@@ -4683,7 +4884,8 @@
             "34⅜"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-08-22": {
           "weekday": "Sunday",
@@ -4702,7 +4904,8 @@
             "36⅛"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-08-23": {
           "weekday": "Monday",
@@ -4721,7 +4924,8 @@
             "36½"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-08-24": {
           "weekday": "Tuesday",
@@ -4746,7 +4950,8 @@
             "35¼"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-08-25": {
           "weekday": "Wednesday",
@@ -4765,7 +4970,8 @@
             "32⅝"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-08-26": {
           "weekday": "Thursday",
@@ -4784,7 +4990,8 @@
             "28⅜"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-08-27": {
           "weekday": "Friday",
@@ -4803,7 +5010,8 @@
             "22¾"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-08-28": {
           "weekday": "Saturday",
@@ -4828,7 +5036,8 @@
             "16"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-08-29": {
           "weekday": "Sunday",
@@ -4847,7 +5056,8 @@
             "8¼ · 59¾"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-08-30": {
           "weekday": "Monday",
@@ -4866,7 +5076,8 @@
             "51"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-08-31": {
           "weekday": "Tuesday",
@@ -4891,7 +5102,8 @@
             "42⅛"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         }
       }
     },
@@ -4915,7 +5127,8 @@
             "33⅞"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-09-02": {
           "weekday": "Thursday",
@@ -4934,7 +5147,8 @@
             "26¼"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-09-03": {
           "weekday": "Friday",
@@ -4953,7 +5167,8 @@
             "20"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-09-04": {
           "weekday": "Saturday",
@@ -4978,7 +5193,8 @@
             "15¼"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-09-05": {
           "weekday": "Sunday",
@@ -4997,7 +5213,8 @@
             "12½"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-09-06": {
           "weekday": "Monday",
@@ -5016,7 +5233,8 @@
             "11⅝"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-09-07": {
           "weekday": "Tuesday",
@@ -5035,7 +5253,8 @@
             "12⅞"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-09-08": {
           "weekday": "Wednesday",
@@ -5054,7 +5273,8 @@
             "16⅛"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-09-09": {
           "weekday": "Thursday",
@@ -5073,7 +5293,8 @@
             "20⅞"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-09-10": {
           "weekday": "Friday",
@@ -5092,7 +5313,8 @@
             "26¾"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-09-11": {
           "weekday": "Saturday",
@@ -5117,7 +5339,8 @@
             "33¼"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-09-12": {
           "weekday": "Sunday",
@@ -5142,7 +5365,8 @@
             "39¾"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-09-13": {
           "weekday": "Monday",
@@ -5167,7 +5391,8 @@
             "45⅞"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-09-14": {
           "weekday": "Tuesday",
@@ -5192,7 +5417,8 @@
             "51¼"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-09-15": {
           "weekday": "Wednesday",
@@ -5217,7 +5443,8 @@
             "55⅝"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-09-16": {
           "weekday": "Thursday",
@@ -5236,7 +5463,8 @@
             "58⅞"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-09-17": {
           "weekday": "Friday",
@@ -5261,7 +5489,8 @@
             "60"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-09-18": {
           "weekday": "Saturday",
@@ -5280,7 +5509,8 @@
             "1"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-09-19": {
           "weekday": "Sunday",
@@ -5299,7 +5529,8 @@
             "2⅛"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-09-20": {
           "weekday": "Monday",
@@ -5318,7 +5549,8 @@
             "2⅛"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-09-21": {
           "weekday": "Tuesday",
@@ -5337,7 +5569,8 @@
             "1 · 58⅞"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-09-22": {
           "weekday": "Wednesday",
@@ -5362,7 +5595,8 @@
             "55¾"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-09-23": {
           "weekday": "Thursday",
@@ -5381,7 +5615,8 @@
             "51⅝"
           ],
           "saka": 31,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-09-24": {
           "weekday": "Friday",
@@ -5400,7 +5635,8 @@
             "46½"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-09-25": {
           "weekday": "Saturday",
@@ -5419,7 +5655,8 @@
             "40½"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-09-26": {
           "weekday": "Sunday",
@@ -5438,7 +5675,8 @@
             "33¾"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-09-27": {
           "weekday": "Monday",
@@ -5457,7 +5695,8 @@
             "26½"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-09-28": {
           "weekday": "Tuesday",
@@ -5476,7 +5715,8 @@
             "19"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-09-29": {
           "weekday": "Wednesday",
@@ -5495,7 +5735,8 @@
             "11½"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-09-30": {
           "weekday": "Thursday",
@@ -5520,7 +5761,8 @@
             "4½ · 58¼"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         }
       }
     },
@@ -5544,7 +5786,8 @@
             "53⅛"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-10-02": {
           "weekday": "Saturday",
@@ -5569,7 +5812,8 @@
             "49⅝"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-10-03": {
           "weekday": "Sunday",
@@ -5588,7 +5832,8 @@
             "47⅞"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-10-04": {
           "weekday": "Monday",
@@ -5607,7 +5852,8 @@
             "48¼"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-10-05": {
           "weekday": "Tuesday",
@@ -5626,7 +5872,8 @@
             "50⅝"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-10-06": {
           "weekday": "Wednesday",
@@ -5645,7 +5892,8 @@
             "54¾"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-10-07": {
           "weekday": "Thursday",
@@ -5664,7 +5912,8 @@
             "60"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-10-08": {
           "weekday": "Friday",
@@ -5683,7 +5932,8 @@
             "0⅜"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-10-09": {
           "weekday": "Saturday",
@@ -5708,7 +5958,8 @@
             "6¾"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-10-10": {
           "weekday": "Sunday",
@@ -5733,7 +5984,8 @@
             "13⅜"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-10-11": {
           "weekday": "Monday",
@@ -5752,7 +6004,8 @@
             "19⅝"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-10-12": {
           "weekday": "Tuesday",
@@ -5771,7 +6024,8 @@
             "24¾"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-10-13": {
           "weekday": "Wednesday",
@@ -5790,7 +6044,8 @@
             "28¾"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-10-14": {
           "weekday": "Thursday",
@@ -5809,7 +6064,8 @@
             "31¼"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-10-15": {
           "weekday": "Friday",
@@ -5828,7 +6084,8 @@
             "32⅜"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-10-16": {
           "weekday": "Saturday",
@@ -5847,7 +6104,8 @@
             "32¼"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-10-17": {
           "weekday": "Sunday",
@@ -5872,7 +6130,8 @@
             "31"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-10-18": {
           "weekday": "Monday",
@@ -5891,7 +6150,8 @@
             "28⅞"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-10-19": {
           "weekday": "Tuesday",
@@ -5910,7 +6170,8 @@
             "26"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-10-20": {
           "weekday": "Wednesday",
@@ -5929,7 +6190,8 @@
             "22½"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-10-21": {
           "weekday": "Thursday",
@@ -5948,7 +6210,8 @@
             "18½"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-10-22": {
           "weekday": "Friday",
@@ -5967,7 +6230,8 @@
             "14"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-10-23": {
           "weekday": "Saturday",
@@ -5986,7 +6250,8 @@
             "9⅛"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-10-24": {
           "weekday": "Sunday",
@@ -6005,7 +6270,8 @@
             "3⅞ · 58⅜"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-10-25": {
           "weekday": "Monday",
@@ -6024,7 +6290,8 @@
             "52⅝"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-10-26": {
           "weekday": "Tuesday",
@@ -6049,7 +6316,8 @@
             "46¾"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-10-27": {
           "weekday": "Wednesday",
@@ -6074,7 +6342,8 @@
             "41¼"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-10-28": {
           "weekday": "Thursday",
@@ -6099,7 +6368,8 @@
             "36⅛"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-10-29": {
           "weekday": "Friday",
@@ -6124,7 +6394,8 @@
             "31⅞"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-10-30": {
           "weekday": "Saturday",
@@ -6143,7 +6414,8 @@
             "28¾"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-10-31": {
           "weekday": "Sunday",
@@ -6162,7 +6434,8 @@
             "27⅛"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         }
       }
     },
@@ -6186,7 +6459,8 @@
             "27¼"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-11-02": {
           "weekday": "Tuesday",
@@ -6205,7 +6479,8 @@
             "29⅛"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-11-03": {
           "weekday": "Wednesday",
@@ -6224,7 +6499,8 @@
             "32⅞"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-11-04": {
           "weekday": "Thursday",
@@ -6243,7 +6519,8 @@
             "38⅛"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-11-05": {
           "weekday": "Friday",
@@ -6262,7 +6539,8 @@
             "44⅜"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-11-06": {
           "weekday": "Saturday",
@@ -6281,7 +6559,8 @@
             "51⅛"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-11-07": {
           "weekday": "Sunday",
@@ -6300,7 +6579,8 @@
             "57½"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-11-08": {
           "weekday": "Monday",
@@ -6319,7 +6599,8 @@
             "60"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-11-09": {
           "weekday": "Tuesday",
@@ -6344,7 +6625,8 @@
             "2⅞"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-11-10": {
           "weekday": "Wednesday",
@@ -6363,7 +6645,8 @@
             "6⅞"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-11-11": {
           "weekday": "Thursday",
@@ -6382,7 +6665,8 @@
             "9¼"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-11-12": {
           "weekday": "Friday",
@@ -6401,7 +6685,8 @@
             "9¾"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-11-13": {
           "weekday": "Saturday",
@@ -6420,7 +6705,8 @@
             "8¾"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-11-14": {
           "weekday": "Sunday",
@@ -6439,7 +6725,8 @@
             "6¼"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-11-15": {
           "weekday": "Monday",
@@ -6458,7 +6745,8 @@
             "2⅝ · 58⅛"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-11-16": {
           "weekday": "Tuesday",
@@ -6483,7 +6771,8 @@
             "53⅛"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-11-17": {
           "weekday": "Wednesday",
@@ -6502,7 +6791,8 @@
             "47⅞"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-11-18": {
           "weekday": "Thursday",
@@ -6521,7 +6811,8 @@
             "42½"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-11-19": {
           "weekday": "Friday",
@@ -6540,7 +6831,8 @@
             "37⅛"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-11-20": {
           "weekday": "Saturday",
@@ -6559,7 +6851,8 @@
             "32"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-11-21": {
           "weekday": "Sunday",
@@ -6578,7 +6871,8 @@
             "27⅛"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-11-22": {
           "weekday": "Monday",
@@ -6597,7 +6891,8 @@
             "22⅜"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-11-23": {
           "weekday": "Tuesday",
@@ -6616,7 +6911,8 @@
             "18⅛"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-11-24": {
           "weekday": "Wednesday",
@@ -6635,7 +6931,8 @@
             "14¼"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-11-25": {
           "weekday": "Thursday",
@@ -6654,7 +6951,8 @@
             "10⅞"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-11-26": {
           "weekday": "Friday",
@@ -6673,7 +6971,8 @@
             "8⅛"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-11-27": {
           "weekday": "Saturday",
@@ -6692,7 +6991,8 @@
             "6½"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-11-28": {
           "weekday": "Sunday",
@@ -6711,7 +7011,8 @@
             "5⅞"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-11-29": {
           "weekday": "Monday",
@@ -6730,7 +7031,8 @@
             "6⅝"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-11-30": {
           "weekday": "Tuesday",
@@ -6749,7 +7051,8 @@
             "8⅞"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         }
       }
     },
@@ -6773,7 +7076,8 @@
             "12¾"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2027-12-02": {
           "weekday": "Thursday",
@@ -6792,7 +7096,8 @@
             "17⅞"
           ],
           "saka": 10,
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2027-12-03": {
           "weekday": "Friday",
@@ -6811,7 +7116,8 @@
             "24⅛"
           ],
           "saka": 11,
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2027-12-04": {
           "weekday": "Saturday",
@@ -6836,7 +7142,8 @@
             "30⅞"
           ],
           "saka": 12,
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2027-12-05": {
           "weekday": "Sunday",
@@ -6855,7 +7162,8 @@
             "37½"
           ],
           "saka": 13,
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2027-12-06": {
           "weekday": "Monday",
@@ -6874,7 +7182,8 @@
             "43½"
           ],
           "saka": 14,
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2027-12-07": {
           "weekday": "Tuesday",
@@ -6893,7 +7202,8 @@
             "48"
           ],
           "saka": 15,
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2027-12-08": {
           "weekday": "Wednesday",
@@ -6912,7 +7222,8 @@
             "50⅞"
           ],
           "saka": 16,
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2027-12-09": {
           "weekday": "Thursday",
@@ -6931,7 +7242,8 @@
             "51¾"
           ],
           "saka": 17,
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2027-12-10": {
           "weekday": "Friday",
@@ -6950,7 +7262,8 @@
             "50⅝"
           ],
           "saka": 18,
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2027-12-11": {
           "weekday": "Saturday",
@@ -6969,7 +7282,8 @@
             "47⅝"
           ],
           "saka": 19,
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2027-12-12": {
           "weekday": "Sunday",
@@ -6988,7 +7302,8 @@
             "43⅛"
           ],
           "saka": 20,
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2027-12-13": {
           "weekday": "Monday",
@@ -7007,7 +7322,8 @@
             "37⅜"
           ],
           "saka": 21,
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2027-12-14": {
           "weekday": "Tuesday",
@@ -7026,7 +7342,8 @@
             "30⅞"
           ],
           "saka": 22,
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2027-12-15": {
           "weekday": "Wednesday",
@@ -7045,7 +7362,8 @@
             "23¾"
           ],
           "saka": 23,
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2027-12-16": {
           "weekday": "Thursday",
@@ -7070,7 +7388,8 @@
             "16⅝"
           ],
           "saka": 24,
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2027-12-17": {
           "weekday": "Friday",
@@ -7095,7 +7414,8 @@
             "9⅝"
           ],
           "saka": 25,
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2027-12-18": {
           "weekday": "Saturday",
@@ -7114,7 +7434,8 @@
             "3⅛ · 57¼"
           ],
           "saka": 26,
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2027-12-19": {
           "weekday": "Sunday",
@@ -7133,7 +7454,8 @@
             "52⅛"
           ],
           "saka": 27,
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2027-12-20": {
           "weekday": "Monday",
@@ -7152,7 +7474,8 @@
             "47⅞"
           ],
           "saka": 28,
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2027-12-21": {
           "weekday": "Tuesday",
@@ -7177,7 +7500,8 @@
             "44⅝"
           ],
           "saka": 29,
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2027-12-22": {
           "weekday": "Wednesday",
@@ -7202,7 +7526,8 @@
             "42¼"
           ],
           "saka": 30,
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2027-12-23": {
           "weekday": "Thursday",
@@ -7221,7 +7546,8 @@
             "41⅛"
           ],
           "saka": 1,
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2027-12-24": {
           "weekday": "Friday",
@@ -7240,7 +7566,8 @@
             "40⅞"
           ],
           "saka": 2,
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2027-12-25": {
           "weekday": "Saturday",
@@ -7265,7 +7592,8 @@
             "41⅞"
           ],
           "saka": 3,
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2027-12-26": {
           "weekday": "Sunday",
@@ -7284,7 +7612,8 @@
             "44"
           ],
           "saka": 4,
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2027-12-27": {
           "weekday": "Monday",
@@ -7303,7 +7632,8 @@
             "47¼"
           ],
           "saka": 5,
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2027-12-28": {
           "weekday": "Tuesday",
@@ -7322,7 +7652,8 @@
             "51⅝"
           ],
           "saka": 6,
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2027-12-29": {
           "weekday": "Wednesday",
@@ -7341,7 +7672,8 @@
             "57⅛"
           ],
           "saka": 7,
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2027-12-30": {
           "weekday": "Thursday",
@@ -7360,7 +7692,8 @@
             "60"
           ],
           "saka": 8,
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2027-12-31": {
           "weekday": "Friday",
@@ -7379,7 +7712,8 @@
             "3⅜"
           ],
           "saka": 9,
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         }
       }
     }

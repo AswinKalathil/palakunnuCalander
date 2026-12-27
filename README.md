@@ -8,6 +8,7 @@ Deploy: upload this folder to GitHub, then Settings → Pages → Deploy from a 
 - `yellow` highlights the cell; `red` makes the date red; `bg` is a cell photo in assets/.
 - Add `assets/YYYY/MM/YYYY-MM-DD-bg.jpg` to set that date's calendar-cell background automatically.
 - Add `assets/YYYY/MM/YYYY-MM-DD.jpg` (or `.jpeg`, `.png`, `.webp`, `.gif`, `.avif`, or `.svg`) to show an image in that date's details.
+- Hijri day numbers use the [Kerala 2026](https://jathaka.com/tools/calendar/2026/) and [Kerala 2027](https://jathaka.com/tools/calendar/2027/) crescent-sighting calendars as the Kasaragod regional reference; unannounced month starts are estimates and local sightings may vary by a day.
 - `poster` names an entry under `posters` at the top of the file.
 - New year: add data/YEAR.json and list the year in data/years.json.
 

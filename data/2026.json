@@ -688,7 +688,8 @@
           ],
           "saka": 12,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-02-02": {
           "weekday": "Monday",
@@ -708,7 +709,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-02-03": {
           "weekday": "Tuesday",
@@ -728,7 +730,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-02-04": {
           "weekday": "Wednesday",
@@ -748,7 +751,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-02-05": {
           "weekday": "Thursday",
@@ -774,7 +778,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-02-06": {
           "weekday": "Friday",
@@ -800,7 +805,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-02-07": {
           "weekday": "Saturday",
@@ -820,7 +826,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-02-08": {
           "weekday": "Sunday",
@@ -840,7 +847,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-02-09": {
           "weekday": "Monday",
@@ -860,7 +868,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-02-10": {
           "weekday": "Tuesday",
@@ -880,7 +889,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-02-11": {
           "weekday": "Wednesday",
@@ -900,7 +910,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-02-12": {
           "weekday": "Thursday",
@@ -926,7 +937,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-02-13": {
           "weekday": "Friday",
@@ -946,7 +958,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-02-14": {
           "weekday": "Saturday",
@@ -966,7 +979,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-02-15": {
           "weekday": "Sunday",
@@ -992,7 +1006,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-02-16": {
           "weekday": "Monday",
@@ -1012,7 +1027,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-02-17": {
           "weekday": "Tuesday",
@@ -1032,7 +1048,8 @@
           ],
           "saka": 28,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-02-18": {
           "weekday": "Wednesday",
@@ -1052,7 +1069,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-02-19": {
           "weekday": "Thursday",
@@ -1072,7 +1090,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-02-20": {
           "weekday": "Friday",
@@ -1092,7 +1111,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-02-21": {
           "weekday": "Saturday",
@@ -1112,7 +1132,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-02-22": {
           "weekday": "Sunday",
@@ -1132,7 +1153,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-02-23": {
           "weekday": "Monday",
@@ -1152,7 +1174,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-02-24": {
           "weekday": "Tuesday",
@@ -1172,7 +1195,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-02-25": {
           "weekday": "Wednesday",
@@ -1192,7 +1216,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-02-26": {
           "weekday": "Thursday",
@@ -1212,7 +1237,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-02-27": {
           "weekday": "Friday",
@@ -1232,7 +1258,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-02-28": {
           "weekday": "Saturday",
@@ -1252,7 +1279,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         }
       }
     },
@@ -1277,7 +1305,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-03-02": {
           "weekday": "Monday",
@@ -1297,7 +1326,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-03-03": {
           "weekday": "Tuesday",
@@ -1323,7 +1353,8 @@
           ],
           "saka": 12,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-03-04": {
           "weekday": "Wednesday",
@@ -1343,7 +1374,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-03-05": {
           "weekday": "Thursday",
@@ -1363,7 +1395,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-03-06": {
           "weekday": "Friday",
@@ -1383,7 +1416,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-03-07": {
           "weekday": "Saturday",
@@ -1403,7 +1437,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-03-08": {
           "weekday": "Sunday",
@@ -1429,7 +1464,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-03-09": {
           "weekday": "Monday",
@@ -1449,7 +1485,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-03-10": {
           "weekday": "Tuesday",
@@ -1475,7 +1512,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-03-11": {
           "weekday": "Wednesday",
@@ -1495,7 +1533,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-03-12": {
           "weekday": "Thursday",
@@ -1515,7 +1554,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-03-13": {
           "weekday": "Friday",
@@ -1541,7 +1581,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-03-14": {
           "weekday": "Saturday",
@@ -1567,7 +1608,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-03-15": {
           "weekday": "Sunday",
@@ -1593,7 +1635,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-03-16": {
           "weekday": "Monday",
@@ -1619,7 +1662,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-03-17": {
           "weekday": "Tuesday",
@@ -1645,7 +1689,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-03-18": {
           "weekday": "Wednesday",
@@ -1671,7 +1716,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-03-19": {
           "weekday": "Thursday",
@@ -1697,7 +1743,8 @@
           ],
           "saka": 28,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-03-20": {
           "weekday": "Friday",
@@ -1723,7 +1770,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-03-21": {
           "weekday": "Saturday",
@@ -1743,7 +1791,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-03-22": {
           "weekday": "Sunday",
@@ -1763,7 +1812,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-03-23": {
           "weekday": "Monday",
@@ -1789,7 +1839,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-03-24": {
           "weekday": "Tuesday",
@@ -1809,7 +1860,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-03-25": {
           "weekday": "Wednesday",
@@ -1835,7 +1887,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-03-26": {
           "weekday": "Thursday",
@@ -1861,7 +1914,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-03-27": {
           "weekday": "Friday",
@@ -1887,7 +1941,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-03-28": {
           "weekday": "Saturday",
@@ -1913,7 +1968,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-03-29": {
           "weekday": "Sunday",
@@ -1939,7 +1995,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-03-30": {
           "weekday": "Monday",
@@ -1965,7 +2022,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-03-31": {
           "weekday": "Tuesday",
@@ -1991,7 +2049,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         }
       }
     },
@@ -2016,7 +2075,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-04-02": {
           "weekday": "Thursday",
@@ -2042,7 +2102,8 @@
           ],
           "saka": 12,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-04-03": {
           "weekday": "Friday",
@@ -2068,7 +2129,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-04-04": {
           "weekday": "Saturday",
@@ -2088,7 +2150,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-04-05": {
           "weekday": "Sunday",
@@ -2114,7 +2177,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-04-06": {
           "weekday": "Monday",
@@ -2134,7 +2198,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-04-07": {
           "weekday": "Tuesday",
@@ -2154,7 +2219,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-04-08": {
           "weekday": "Wednesday",
@@ -2174,7 +2240,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-04-09": {
           "weekday": "Thursday",
@@ -2194,7 +2261,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-04-10": {
           "weekday": "Friday",
@@ -2214,7 +2282,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-04-11": {
           "weekday": "Saturday",
@@ -2234,7 +2303,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-04-12": {
           "weekday": "Sunday",
@@ -2254,7 +2324,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-04-13": {
           "weekday": "Monday",
@@ -2274,7 +2345,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-04-14": {
           "weekday": "Tuesday",
@@ -2305,7 +2377,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-04-15": {
           "weekday": "Wednesday",
@@ -2331,7 +2404,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-04-16": {
           "weekday": "Thursday",
@@ -2351,7 +2425,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-04-17": {
           "weekday": "Friday",
@@ -2371,7 +2446,8 @@
           ],
           "saka": 27,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-04-18": {
           "weekday": "Saturday",
@@ -2391,7 +2467,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2026-04-19": {
           "weekday": "Sunday",
@@ -2411,7 +2488,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-04-20": {
           "weekday": "Monday",
@@ -2431,7 +2509,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-04-21": {
           "weekday": "Tuesday",
@@ -2451,7 +2530,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-04-22": {
           "weekday": "Wednesday",
@@ -2471,7 +2551,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-04-23": {
           "weekday": "Thursday",
@@ -2497,7 +2578,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-04-24": {
           "weekday": "Friday",
@@ -2517,7 +2599,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-04-25": {
           "weekday": "Saturday",
@@ -2537,7 +2620,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-04-26": {
           "weekday": "Sunday",
@@ -2557,7 +2641,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-04-27": {
           "weekday": "Monday",
@@ -2577,7 +2662,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-04-28": {
           "weekday": "Tuesday",
@@ -2597,7 +2683,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-04-29": {
           "weekday": "Wednesday",
@@ -2617,7 +2704,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-04-30": {
           "weekday": "Thursday",
@@ -2637,7 +2725,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         }
       }
     },
@@ -2668,7 +2757,8 @@
           ],
           "saka": 11,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-05-02": {
           "weekday": "Saturday",
@@ -2688,7 +2778,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-05-03": {
           "weekday": "Sunday",
@@ -2708,7 +2799,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-05-04": {
           "weekday": "Monday",
@@ -2728,7 +2820,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-05-05": {
           "weekday": "Tuesday",
@@ -2748,7 +2841,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-05-06": {
           "weekday": "Wednesday",
@@ -2768,7 +2862,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-05-07": {
           "weekday": "Thursday",
@@ -2788,7 +2883,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-05-08": {
           "weekday": "Friday",
@@ -2808,7 +2904,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-05-09": {
           "weekday": "Saturday",
@@ -2828,7 +2925,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-05-10": {
           "weekday": "Sunday",
@@ -2848,7 +2946,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-05-11": {
           "weekday": "Monday",
@@ -2868,7 +2967,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-05-12": {
           "weekday": "Tuesday",
@@ -2888,7 +2988,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-05-13": {
           "weekday": "Wednesday",
@@ -2908,7 +3009,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-05-14": {
           "weekday": "Thursday",
@@ -2934,7 +3036,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-05-15": {
           "weekday": "Friday",
@@ -2954,7 +3057,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-05-16": {
           "weekday": "Saturday",
@@ -2974,7 +3078,8 @@
           ],
           "saka": 26,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-05-17": {
           "weekday": "Sunday",
@@ -2994,7 +3099,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-05-18": {
           "weekday": "Monday",
@@ -3014,7 +3120,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2026-05-19": {
           "weekday": "Tuesday",
@@ -3034,7 +3141,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-05-20": {
           "weekday": "Wednesday",
@@ -3054,7 +3162,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-05-21": {
           "weekday": "Thursday",
@@ -3074,7 +3183,8 @@
           ],
           "saka": 31,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-05-22": {
           "weekday": "Friday",
@@ -3094,7 +3204,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-05-23": {
           "weekday": "Saturday",
@@ -3114,7 +3225,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-05-24": {
           "weekday": "Sunday",
@@ -3134,7 +3246,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-05-25": {
           "weekday": "Monday",
@@ -3154,7 +3267,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-05-26": {
           "weekday": "Tuesday",
@@ -3174,7 +3288,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-05-27": {
           "weekday": "Wednesday",
@@ -3200,7 +3315,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-05-28": {
           "weekday": "Thursday",
@@ -3220,7 +3336,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-05-29": {
           "weekday": "Friday",
@@ -3240,7 +3357,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-05-30": {
           "weekday": "Saturday",
@@ -3260,7 +3378,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-05-31": {
           "weekday": "Sunday",
@@ -3280,7 +3399,8 @@
           ],
           "saka": 10,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         }
       }
     },
@@ -3305,7 +3425,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-06-02": {
           "weekday": "Tuesday",
@@ -3325,7 +3446,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-06-03": {
           "weekday": "Wednesday",
@@ -3345,7 +3467,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-06-04": {
           "weekday": "Thursday",
@@ -3365,7 +3488,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-06-05": {
           "weekday": "Friday",
@@ -3385,7 +3509,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-06-06": {
           "weekday": "Saturday",
@@ -3405,7 +3530,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-06-07": {
           "weekday": "Sunday",
@@ -3425,7 +3551,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-06-08": {
           "weekday": "Monday",
@@ -3445,7 +3572,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-06-09": {
           "weekday": "Tuesday",
@@ -3465,7 +3593,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-06-10": {
           "weekday": "Wednesday",
@@ -3485,7 +3614,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-06-11": {
           "weekday": "Thursday",
@@ -3505,7 +3635,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-06-12": {
           "weekday": "Friday",
@@ -3525,7 +3656,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-06-13": {
           "weekday": "Saturday",
@@ -3545,7 +3677,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-06-14": {
           "weekday": "Sunday",
@@ -3565,7 +3698,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-06-15": {
           "weekday": "Monday",
@@ -3591,7 +3725,8 @@
           ],
           "saka": 25,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-06-16": {
           "weekday": "Tuesday",
@@ -3611,7 +3746,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-06-17": {
           "weekday": "Wednesday",
@@ -3631,7 +3767,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-06-18": {
           "weekday": "Thursday",
@@ -3651,7 +3788,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-06-19": {
           "weekday": "Friday",
@@ -3671,7 +3809,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-06-20": {
           "weekday": "Saturday",
@@ -3691,7 +3830,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-06-21": {
           "weekday": "Sunday",
@@ -3711,7 +3851,8 @@
           ],
           "saka": 31,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-06-22": {
           "weekday": "Monday",
@@ -3731,7 +3872,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-06-23": {
           "weekday": "Tuesday",
@@ -3751,7 +3893,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-06-24": {
           "weekday": "Wednesday",
@@ -3771,7 +3914,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-06-25": {
           "weekday": "Thursday",
@@ -3797,7 +3941,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-06-26": {
           "weekday": "Friday",
@@ -3817,7 +3962,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-06-27": {
           "weekday": "Saturday",
@@ -3837,7 +3983,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-06-28": {
           "weekday": "Sunday",
@@ -3857,7 +4004,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-06-29": {
           "weekday": "Monday",
@@ -3877,7 +4025,8 @@
           ],
           "saka": 8,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-06-30": {
           "weekday": "Tuesday",
@@ -3897,7 +4046,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         }
       }
     },
@@ -3922,7 +4072,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-07-02": {
           "weekday": "Thursday",
@@ -3942,7 +4093,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-07-03": {
           "weekday": "Friday",
@@ -3962,7 +4114,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-07-04": {
           "weekday": "Saturday",
@@ -3982,7 +4135,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-07-05": {
           "weekday": "Sunday",
@@ -4002,7 +4156,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-07-06": {
           "weekday": "Monday",
@@ -4022,7 +4177,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-07-07": {
           "weekday": "Tuesday",
@@ -4042,7 +4198,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-07-08": {
           "weekday": "Wednesday",
@@ -4062,7 +4219,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-07-09": {
           "weekday": "Thursday",
@@ -4082,7 +4240,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-07-10": {
           "weekday": "Friday",
@@ -4102,7 +4261,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-07-11": {
           "weekday": "Saturday",
@@ -4122,7 +4282,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-07-12": {
           "weekday": "Sunday",
@@ -4142,7 +4303,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-07-13": {
           "weekday": "Monday",
@@ -4162,7 +4324,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-07-14": {
           "weekday": "Tuesday",
@@ -4182,7 +4345,8 @@
           ],
           "saka": 23,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-07-15": {
           "weekday": "Wednesday",
@@ -4202,7 +4366,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-07-16": {
           "weekday": "Thursday",
@@ -4228,7 +4393,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-07-17": {
           "weekday": "Friday",
@@ -4248,7 +4414,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-07-18": {
           "weekday": "Saturday",
@@ -4268,7 +4435,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-07-19": {
           "weekday": "Sunday",
@@ -4288,7 +4456,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-07-20": {
           "weekday": "Monday",
@@ -4308,7 +4477,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-07-21": {
           "weekday": "Tuesday",
@@ -4328,7 +4498,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-07-22": {
           "weekday": "Wednesday",
@@ -4348,7 +4519,8 @@
           ],
           "saka": 31,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-07-23": {
           "weekday": "Thursday",
@@ -4368,7 +4540,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-07-24": {
           "weekday": "Friday",
@@ -4388,7 +4561,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-07-25": {
           "weekday": "Saturday",
@@ -4408,7 +4582,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-07-26": {
           "weekday": "Sunday",
@@ -4428,7 +4603,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-07-27": {
           "weekday": "Monday",
@@ -4448,7 +4624,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-07-28": {
           "weekday": "Tuesday",
@@ -4468,7 +4645,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-07-29": {
           "weekday": "Wednesday",
@@ -4488,7 +4666,8 @@
           ],
           "saka": 7,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-07-30": {
           "weekday": "Thursday",
@@ -4508,7 +4687,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-07-31": {
           "weekday": "Friday",
@@ -4528,7 +4708,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         }
       }
     },
@@ -4553,7 +4734,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-08-02": {
           "weekday": "Sunday",
@@ -4573,7 +4755,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-08-03": {
           "weekday": "Monday",
@@ -4593,7 +4776,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-08-04": {
           "weekday": "Tuesday",
@@ -4613,7 +4797,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-08-05": {
           "weekday": "Wednesday",
@@ -4633,7 +4818,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-08-06": {
           "weekday": "Thursday",
@@ -4653,7 +4839,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-08-07": {
           "weekday": "Friday",
@@ -4673,7 +4860,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-08-08": {
           "weekday": "Saturday",
@@ -4693,7 +4881,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-08-09": {
           "weekday": "Sunday",
@@ -4713,7 +4902,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-08-10": {
           "weekday": "Monday",
@@ -4733,7 +4923,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-08-11": {
           "weekday": "Tuesday",
@@ -4753,7 +4944,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-08-12": {
           "weekday": "Wednesday",
@@ -4779,7 +4971,8 @@
           ],
           "saka": 21,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-08-13": {
           "weekday": "Thursday",
@@ -4799,7 +4992,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-08-14": {
           "weekday": "Friday",
@@ -4819,7 +5013,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-08-15": {
           "weekday": "Saturday",
@@ -4845,7 +5040,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-08-16": {
           "weekday": "Sunday",
@@ -4865,7 +5061,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-08-17": {
           "weekday": "Monday",
@@ -4891,7 +5088,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-08-18": {
           "weekday": "Tuesday",
@@ -4911,7 +5109,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-08-19": {
           "weekday": "Wednesday",
@@ -4931,7 +5130,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-08-20": {
           "weekday": "Thursday",
@@ -4951,7 +5151,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-08-21": {
           "weekday": "Friday",
@@ -4971,7 +5172,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-08-22": {
           "weekday": "Saturday",
@@ -4991,7 +5193,8 @@
           ],
           "saka": 31,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-08-23": {
           "weekday": "Sunday",
@@ -5011,7 +5214,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-08-24": {
           "weekday": "Monday",
@@ -5031,7 +5235,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-08-25": {
           "weekday": "Tuesday",
@@ -5057,7 +5262,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-08-26": {
           "weekday": "Wednesday",
@@ -5083,7 +5289,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-08-27": {
           "weekday": "Thursday",
@@ -5109,7 +5316,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-08-28": {
           "weekday": "Friday",
@@ -5140,7 +5348,8 @@
           ],
           "saka": 6,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-08-29": {
           "weekday": "Saturday",
@@ -5160,7 +5369,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-08-30": {
           "weekday": "Sunday",
@@ -5180,7 +5390,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-08-31": {
           "weekday": "Monday",
@@ -5200,7 +5411,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         }
       }
     },
@@ -5225,7 +5437,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-09-02": {
           "weekday": "Wednesday",
@@ -5245,7 +5458,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-09-03": {
           "weekday": "Thursday",
@@ -5265,7 +5479,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-09-04": {
           "weekday": "Friday",
@@ -5291,7 +5506,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-09-05": {
           "weekday": "Saturday",
@@ -5311,7 +5527,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-09-06": {
           "weekday": "Sunday",
@@ -5331,7 +5548,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-09-07": {
           "weekday": "Monday",
@@ -5351,7 +5569,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-09-08": {
           "weekday": "Tuesday",
@@ -5371,7 +5590,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-09-09": {
           "weekday": "Wednesday",
@@ -5391,7 +5611,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-09-10": {
           "weekday": "Thursday",
@@ -5411,7 +5632,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-09-11": {
           "weekday": "Friday",
@@ -5431,7 +5653,8 @@
           ],
           "saka": 20,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-09-12": {
           "weekday": "Saturday",
@@ -5451,7 +5674,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2026-09-13": {
           "weekday": "Sunday",
@@ -5471,7 +5695,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-09-14": {
           "weekday": "Monday",
@@ -5491,7 +5716,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-09-15": {
           "weekday": "Tuesday",
@@ -5517,7 +5743,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-09-16": {
           "weekday": "Wednesday",
@@ -5537,7 +5764,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-09-17": {
           "weekday": "Thursday",
@@ -5563,7 +5791,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-09-18": {
           "weekday": "Friday",
@@ -5583,7 +5812,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-09-19": {
           "weekday": "Saturday",
@@ -5603,7 +5833,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-09-20": {
           "weekday": "Sunday",
@@ -5623,7 +5854,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-09-21": {
           "weekday": "Monday",
@@ -5649,7 +5881,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-09-22": {
           "weekday": "Tuesday",
@@ -5669,7 +5902,8 @@
           ],
           "saka": 31,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-09-23": {
           "weekday": "Wednesday",
@@ -5689,7 +5923,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-09-24": {
           "weekday": "Thursday",
@@ -5709,7 +5944,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-09-25": {
           "weekday": "Friday",
@@ -5729,7 +5965,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-09-26": {
           "weekday": "Saturday",
@@ -5749,7 +5986,8 @@
           ],
           "saka": 4,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-09-27": {
           "weekday": "Sunday",
@@ -5769,7 +6007,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-09-28": {
           "weekday": "Monday",
@@ -5789,7 +6028,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-09-29": {
           "weekday": "Tuesday",
@@ -5809,7 +6049,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-09-30": {
           "weekday": "Wednesday",
@@ -5829,7 +6070,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         }
       }
     },
@@ -5854,7 +6096,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-10-02": {
           "weekday": "Friday",
@@ -5880,7 +6123,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-10-03": {
           "weekday": "Saturday",
@@ -5900,7 +6144,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-10-04": {
           "weekday": "Sunday",
@@ -5920,7 +6165,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-10-05": {
           "weekday": "Monday",
@@ -5940,7 +6186,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-10-06": {
           "weekday": "Tuesday",
@@ -5960,7 +6207,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-10-07": {
           "weekday": "Wednesday",
@@ -5980,7 +6228,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-10-08": {
           "weekday": "Thursday",
@@ -6000,7 +6249,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-10-09": {
           "weekday": "Friday",
@@ -6020,7 +6270,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-10-10": {
           "weekday": "Saturday",
@@ -6040,7 +6291,8 @@
           ],
           "saka": 18,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-10-11": {
           "weekday": "Sunday",
@@ -6066,7 +6318,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-10-12": {
           "weekday": "Monday",
@@ -6086,7 +6339,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2026-10-13": {
           "weekday": "Tuesday",
@@ -6106,7 +6360,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-10-14": {
           "weekday": "Wednesday",
@@ -6126,7 +6381,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-10-15": {
           "weekday": "Thursday",
@@ -6146,7 +6402,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-10-16": {
           "weekday": "Friday",
@@ -6166,7 +6423,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-10-17": {
           "weekday": "Saturday",
@@ -6192,7 +6450,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-10-18": {
           "weekday": "Sunday",
@@ -6212,7 +6471,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-10-19": {
           "weekday": "Monday",
@@ -6232,7 +6492,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-10-20": {
           "weekday": "Tuesday",
@@ -6258,7 +6519,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-10-21": {
           "weekday": "Wednesday",
@@ -6284,7 +6546,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-10-22": {
           "weekday": "Thursday",
@@ -6304,7 +6567,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-10-23": {
           "weekday": "Friday",
@@ -6324,7 +6588,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-10-24": {
           "weekday": "Saturday",
@@ -6344,7 +6609,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-10-25": {
           "weekday": "Sunday",
@@ -6364,7 +6630,8 @@
           ],
           "saka": 3,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-10-26": {
           "weekday": "Monday",
@@ -6390,7 +6657,8 @@
           ],
           "saka": 4,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-10-27": {
           "weekday": "Tuesday",
@@ -6416,7 +6684,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-10-28": {
           "weekday": "Wednesday",
@@ -6436,7 +6705,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-10-29": {
           "weekday": "Thursday",
@@ -6456,7 +6726,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-10-30": {
           "weekday": "Friday",
@@ -6482,7 +6753,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-10-31": {
           "weekday": "Saturday",
@@ -6502,7 +6774,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         }
       }
     },
@@ -6527,7 +6800,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-11-02": {
           "weekday": "Monday",
@@ -6547,7 +6821,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-11-03": {
           "weekday": "Tuesday",
@@ -6567,7 +6842,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-11-04": {
           "weekday": "Wednesday",
@@ -6587,7 +6863,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-11-05": {
           "weekday": "Thursday",
@@ -6607,7 +6884,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-11-06": {
           "weekday": "Friday",
@@ -6627,7 +6905,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-11-07": {
           "weekday": "Saturday",
@@ -6647,7 +6926,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-11-08": {
           "weekday": "Sunday",
@@ -6673,7 +6953,8 @@
           ],
           "saka": 17,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-11-09": {
           "weekday": "Monday",
@@ -6699,7 +6980,8 @@
           ],
           "saka": 18,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-11-10": {
           "weekday": "Tuesday",
@@ -6725,7 +7007,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-11-11": {
           "weekday": "Wednesday",
@@ -6745,7 +7028,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-11-12": {
           "weekday": "Thursday",
@@ -6765,7 +7049,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-11-13": {
           "weekday": "Friday",
@@ -6785,7 +7070,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-11-14": {
           "weekday": "Saturday",
@@ -6805,7 +7091,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-11-15": {
           "weekday": "Sunday",
@@ -6825,7 +7112,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-11-16": {
           "weekday": "Monday",
@@ -6856,7 +7144,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-11-17": {
           "weekday": "Tuesday",
@@ -6876,7 +7165,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-11-18": {
           "weekday": "Wednesday",
@@ -6896,7 +7186,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-11-19": {
           "weekday": "Thursday",
@@ -6916,7 +7207,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-11-20": {
           "weekday": "Friday",
@@ -6936,7 +7228,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-11-21": {
           "weekday": "Saturday",
@@ -6956,7 +7249,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-11-22": {
           "weekday": "Sunday",
@@ -6976,7 +7270,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-11-23": {
           "weekday": "Monday",
@@ -6996,7 +7291,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-11-24": {
           "weekday": "Tuesday",
@@ -7016,7 +7312,8 @@
           ],
           "saka": 3,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-11-25": {
           "weekday": "Wednesday",
@@ -7036,7 +7333,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-11-26": {
           "weekday": "Thursday",
@@ -7056,7 +7354,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-11-27": {
           "weekday": "Friday",
@@ -7076,7 +7375,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-11-28": {
           "weekday": "Saturday",
@@ -7096,7 +7396,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-11-29": {
           "weekday": "Sunday",
@@ -7116,7 +7417,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-11-30": {
           "weekday": "Monday",
@@ -7136,7 +7438,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         }
       }
     },
@@ -7161,7 +7464,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         },
         "2026-12-02": {
           "weekday": "Wednesday",
@@ -7181,7 +7485,8 @@
           ],
           "saka": 11,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 22
         },
         "2026-12-03": {
           "weekday": "Thursday",
@@ -7201,7 +7506,8 @@
           ],
           "saka": 12,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 23
         },
         "2026-12-04": {
           "weekday": "Friday",
@@ -7221,7 +7527,8 @@
           ],
           "saka": 13,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 24
         },
         "2026-12-05": {
           "weekday": "Saturday",
@@ -7247,7 +7554,8 @@
           ],
           "saka": 14,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 25
         },
         "2026-12-06": {
           "weekday": "Sunday",
@@ -7267,7 +7575,8 @@
           ],
           "saka": 15,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 26
         },
         "2026-12-07": {
           "weekday": "Monday",
@@ -7287,7 +7596,8 @@
           ],
           "saka": 16,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 27
         },
         "2026-12-08": {
           "weekday": "Tuesday",
@@ -7307,7 +7617,8 @@
           ],
           "saka": 17,
           "moon": "●",
-          "calculated": true
+          "calculated": true,
+          "hijri": 28
         },
         "2026-12-09": {
           "weekday": "Wednesday",
@@ -7327,7 +7638,8 @@
           ],
           "saka": 18,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 29
         },
         "2026-12-10": {
           "weekday": "Thursday",
@@ -7347,7 +7659,8 @@
           ],
           "saka": 19,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 30
         },
         "2026-12-11": {
           "weekday": "Friday",
@@ -7367,7 +7680,8 @@
           ],
           "saka": 20,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 1
         },
         "2026-12-12": {
           "weekday": "Saturday",
@@ -7387,7 +7701,8 @@
           ],
           "saka": 21,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 2
         },
         "2026-12-13": {
           "weekday": "Sunday",
@@ -7407,7 +7722,8 @@
           ],
           "saka": 22,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 3
         },
         "2026-12-14": {
           "weekday": "Monday",
@@ -7427,7 +7743,8 @@
           ],
           "saka": 23,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 4
         },
         "2026-12-15": {
           "weekday": "Tuesday",
@@ -7447,7 +7764,8 @@
           ],
           "saka": 24,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 5
         },
         "2026-12-16": {
           "weekday": "Wednesday",
@@ -7467,7 +7785,8 @@
           ],
           "saka": 25,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 6
         },
         "2026-12-17": {
           "weekday": "Thursday",
@@ -7487,7 +7806,8 @@
           ],
           "saka": 26,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 7
         },
         "2026-12-18": {
           "weekday": "Friday",
@@ -7513,7 +7833,8 @@
           ],
           "saka": 27,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 8
         },
         "2026-12-19": {
           "weekday": "Saturday",
@@ -7533,7 +7854,8 @@
           ],
           "saka": 28,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 9
         },
         "2026-12-20": {
           "weekday": "Sunday",
@@ -7553,7 +7875,8 @@
           ],
           "saka": 29,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 10
         },
         "2026-12-21": {
           "weekday": "Monday",
@@ -7573,7 +7896,8 @@
           ],
           "saka": 30,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 11
         },
         "2026-12-22": {
           "weekday": "Tuesday",
@@ -7599,7 +7923,8 @@
           ],
           "saka": 1,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 12
         },
         "2026-12-23": {
           "weekday": "Wednesday",
@@ -7625,7 +7950,8 @@
           ],
           "saka": 2,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 13
         },
         "2026-12-24": {
           "weekday": "Thursday",
@@ -7645,7 +7971,8 @@
           ],
           "saka": 3,
           "moon": "○",
-          "calculated": true
+          "calculated": true,
+          "hijri": 14
         },
         "2026-12-25": {
           "weekday": "Friday",
@@ -7671,7 +7998,8 @@
           ],
           "saka": 4,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 15
         },
         "2026-12-26": {
           "weekday": "Saturday",
@@ -7691,7 +8019,8 @@
           ],
           "saka": 5,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 16
         },
         "2026-12-27": {
           "weekday": "Sunday",
@@ -7711,7 +8040,8 @@
           ],
           "saka": 6,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 17
         },
         "2026-12-28": {
           "weekday": "Monday",
@@ -7731,7 +8061,8 @@
           ],
           "saka": 7,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 18
         },
         "2026-12-29": {
           "weekday": "Tuesday",
@@ -7751,7 +8082,8 @@
           ],
           "saka": 8,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 19
         },
         "2026-12-30": {
           "weekday": "Wednesday",
@@ -7771,7 +8103,8 @@
           ],
           "saka": 9,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 20
         },
         "2026-12-31": {
           "weekday": "Thursday",
@@ -7791,7 +8124,8 @@
           ],
           "saka": 10,
           "moon": "",
-          "calculated": true
+          "calculated": true,
+          "hijri": 21
         }
       }
     }
