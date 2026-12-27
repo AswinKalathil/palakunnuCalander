@@ -1,0 +1,24 @@
+<!doctype html><html lang="ml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="1800">
+<title>ഇന്ന്</title>
+<style>
+html,body{margin:0;height:100%;font-family:'Noto Sans Malayalam',sans-serif}body{display:grid;place-items:center}
+a{width:100vmin;height:100vmin;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:3vmin;background:#fff;color:#111;text-decoration:none;text-align:center;background-size:cover}
+a.yellow{background-color:#f6d21f}.red strong{color:#c8102e}#ev{font-size:6vmin;font-weight:700;color:#a00d24;line-height:1.25}strong{font:900 36vmin/1 Arial,sans-serif}
+#info{font-size:6.5vmin;font-weight:700;line-height:1.35}#m{font-size:6vmin}
+</style>
+<a id="c" href="index.html"><span id="ev">Loading…</span><div><span id="m"></span><br><strong id="n"></strong></div><span id="info"></span></a>
+<script>
+const $=id=>document.getElementById(id);
+async function show(){
+ const k=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'});
+ try{
+  const r=await fetch(`data/${k.slice(0,4)}.json`,{cache:'no-cache'});if(!r.ok)throw Error();
+  const d=(await r.json()).months[+k.slice(5,7)-1].days[k];
+  $('c').className=[d.red&&'red',d.yellow&&'yellow'].filter(Boolean).join(' ');$('c').href='index.html#date='+k;
+  $('ev').innerHTML=(d.moon||'')+' '+d.festivals.map(f=>f.short||f.name).join('<br>');
+  $('n').textContent=+k.slice(8);$('m').textContent=new Date(k+'T12:00').toLocaleDateString('ml-IN',{month:'long',weekday:'long'});
+  $('info').innerHTML=`${({Dhanu:"ധനു",Makaram:"മകരം",Kumbham:"കുംഭം",Meenam:"മീനം",Medam:"മേടം",Edavam:"ഇടവം",Mithunam:"മിഥുനം",Karkidakam:"കർക്കടകം",Chingam:"ചിങ്ങം",Kanni:"കന്നി",Thulam:"തുലാം",Vrischikam:"വൃശ്ചികം"})[d.malayalamMonth]} ${d.malayalamDate}<br>${d.nakshatra||''}<br>${d.tithi||''}`;
+ }catch{$('ev').textContent=`No calendar data for ${k}`}
+}
+show();document.addEventListener('visibilitychange',()=>{if(!document.hidden)show()});
+</script>
