@@ -35,16 +35,16 @@ async function go(y,i){
 async function open(k){
  await go(+k.slice(0,4),+k.slice(5,7)-1);
  const M=data.months[m],d=M.days[k];if(!d)return;
-  $('info').innerHTML=`${d.calculated?'<p><small>Nakshatra, tithi, nazhika, Saka date and moon mark are calculated for Kasaragod, not typed from the print.</small></p>':''}<h2>${k} (${d.weekday})</h2><p>${d.malayalamMonth} ${d.malayalamDate}, കൊല്ലവർഷം ${d.malayalamYear}</p>
- ${d.festivals.map(f=>`<p><b>${f.name}</b><br>${f.place?`സ്ഥലം: ${f.place}<br>`:''}<small>${f.category} · ${f.status}</small></p>`).join('')||'<p>No headline event entered for this date.</p>'}
- ${d.nakshatra?`<p>നക്ഷത്രം: ${d.nakshatra} ${d.nazhika?' ('+d.nazhika[0]+')':''}<br>തിഥി: ${d.tithi} ${d.nazhika?' ('+d.nazhika[1]+')':''}<br>ശക തീയതി: ${d.saka}${d.hijri?` · ഹിജ്റ തീയതി: ${d.hijri}`:""}</p>`:'<p>Nakshatra and tithi not typed yet for this month.</p>'}
+  $('info').innerHTML=`<h2>${k} (${d.weekday})</h2><p>${d.malayalamMonth} ${d.malayalamDate}, കൊല്ലവർഷം ${d.malayalamYear}</p>
+ ${d.festivals.map(f=>`<p><b>${f.name}</b>${f.place?`<br>സ്ഥലം: ${f.place}`:''}</p>`).join('')}
+ ${d.nakshatra?`<p>നക്ഷത്രം: ${d.nakshatra} ${d.nazhika?' ('+d.nazhika[0]+')':''}<br>തിഥി: ${d.tithi} ${d.nazhika?' ('+d.nazhika[1]+')':''}<br>ശക തീയതി: ${d.saka}${d.hijri?` · ഹിജ്റ തീയതി: ${d.hijri}`:""}</p>`:''}
  <button id="share">Copy link</button>`;
  $('share').onclick=e=>navigator.clipboard.writeText(location.href).then(()=>e.target.textContent='Link copied');
  if(d.poster){const p=new Image();p.src=data.posters[d.poster];p.alt='Festival poster';p.style.width='100%';$('info').append(p)}
  history.replaceState(null,'','#date='+k);if(!$('dlg').open)$('dlg').showModal()
 }
 function search(all){
- const q=$('q').value.trim().toLowerCase(),r=$('results');r.hidden=!(q||all);r.innerHTML='';if(r.hidden)return;
+ const q='',r=$('results');r.hidden=!all;r.innerHTML='';if(r.hidden)return;
  for(const M of data.months)for(const [k,d] of Object.entries(M.days)){
   const date=`${k} ${d.malayalamMonth} ${d.malayalamDate}`;
   const hit=d.festivals.filter(f=>all||`${f.name} ${f.category} ${date}`.toLowerCase().includes(q));
@@ -56,7 +56,7 @@ function search(all){
 $('prev').onclick=()=>go(data.year,m-1);$('next').onclick=()=>go(data.year,m+1);
 $('month').onchange=e=>go(data.year,+e.target.value);$('year').onchange=e=>go(+e.target.value,m);
 $('today').onclick=()=>{const n=new Date();go(n.getFullYear(),n.getMonth())};
-$('list').onclick=()=>{$('q').value='';search($('results').hidden)};$('q').oninput=()=>search();
+$('list').onclick=()=>{search($('results').hidden)};
 $('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 addEventListener('keydown',e=>{if($('dlg').open||e.target.matches('input,select'))return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
 let sx,sy;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});

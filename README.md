@@ -1,13 +1,13 @@
 # Palakkunnu temple calendar
 Run locally: `python3 -m http.server`, then open http://localhost:8000
-## GitHub Pages
-Create a repository, upload this folder's contents, then Settings → Pages → Deploy from a branch → main / root.
-The site appears at https://USER.github.io/REPO/. Push commits to publish changes.
-## Add a year
-Add data/YEAR.json (same shape as 2026.json) and list the year in data/years.json.
+Deploy: upload this folder to GitHub, then Settings → Pages → Deploy from a branch → main / root.
 
-## Data status
-No scanned images. January cells are fully typed; February to December still lack nakshatra, tithi and the small numbers. Check all entries against the print.
+## Editing
+- `data/YEAR.json`: find a date such as "2027-03-16" and edit its fields.
+- Add an event in `festivals`: {"name": "...", "category": "Temple event", "status": "verified"}
+- `yellow` highlights the cell; `red` makes the date red; `bg` is a cell photo in assets/.
+- `poster` names an entry under `posters` at the top of the file.
+- New year: add data/YEAR.json and list the year in data/years.json.
 
 ## Android widget
-Install a web page widget app, add its widget to the home screen and give it https://USER.github.io/REPO/today.html
+Point a web page widget app at https://USER.github.io/REPO/today.html
