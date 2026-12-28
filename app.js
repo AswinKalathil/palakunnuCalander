@@ -76,8 +76,10 @@ $('today').onclick=()=>{const n=new Date();go(n.getFullYear(),n.getMonth())};
 $('list').onclick=()=>{search($('results').hidden)};
 $('close').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 addEventListener('keydown',e=>{if($('dlg').open||e.target.matches('input,select'))return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
-let sx,sy;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
-addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(!$('dlg').open&&(window.visualViewport?.scale||1)<1.05&&Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))$(dx<0?'next':'prev').click()},{passive:true});
+let swipe;
+addEventListener('touchstart',e=>{swipe=e.touches.length===1&&(window.visualViewport?.scale||1)<1.05?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null},{passive:true});
+addEventListener('touchcancel',()=>{swipe=null},{passive:true});
+addEventListener('touchend',e=>{if(!swipe||e.touches.length)return;const dx=e.changedTouches[0].clientX-swipe.x,dy=e.changedTouches[0].clientY-swipe.y;swipe=null;if(!$('dlg').open&&(window.visualViewport?.scale||1)<1.05&&Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))$(dx<0?'next':'prev').click()},{passive:true});
 (async()=>{try{
  years=await(await fetch('data/years.json')).json();
  $('month').append(...names.map((n,i)=>new Option(n,i)));$('year').append(...years.map(y=>new Option(y,y)));
