@@ -17,7 +17,7 @@ async function show(){
   $('c').className=[d.red&&'red',d.yellow&&'yellow'].filter(Boolean).join(' ');$('c').href='index.html#date='+k;
   $('ev').innerHTML=(d.moon||'')+' '+d.festivals.map(f=>f.short||f.name).join('<br>');
   $('n').textContent=+k.slice(8);$('m').textContent=new Date(k+'T12:00').toLocaleDateString('ml-IN',{month:'long',weekday:'long'});
-  $('info').innerHTML=`${({Dhanu:"ധനു",Makaram:"മകരം",Kumbham:"കുംഭം",Meenam:"മീനം",Medam:"മേടം",Edavam:"ഇടവം",Mithunam:"മിഥുനം",Karkidakam:"കർക്കടകം",Chingam:"ചിങ്ങം",Kanni:"കന്നി",Thulam:"തുലാം",Vrischikam:"വൃശ്ചികം"})[d.malayalamMonth]} ${d.malayalamDate}<br>${d.nakshatra||''}<br>${d.tithi||''}`;
+  $('info').innerHTML=`${d.malayalamMonth} ${d.malayalamDate}<br>${d.nakshatra||''}<br>${d.tithi||''}`;
  }catch{$('ev').textContent=`No calendar data for ${k}`}
 }
 show();document.addEventListener('visibilitychange',()=>{if(!document.hidden)show()});
