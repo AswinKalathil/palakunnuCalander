@@ -1,6 +1,7 @@
 body{margin:0 auto;max-width:1000px;padding:6px;background:#f7efd8;color:#111;font-family:'Noto Sans Malayalam',sans-serif;color-scheme:light}
 header{text-align:center;color:#fff;background:#8d1028 url("assets/header.png") center/cover no-repeat;border:6px double #e7b535;padding:8px}h1{color:#ffd91a;margin:0;font-size:clamp(26px,8vw,56px)}header h2,header p{margin:0}header h1,header h2,header p{text-shadow:0 1px 3px rgba(0,0,0,.55)}
 nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:8px 0}button,select,input{font:inherit}
+footer{text-align:center;font-size:12px;color:#555;padding:8px 0}
 main{container-type:inline-size;background:#cfe6f5;}main{min-width:0}
 #title{display:flex;align-items:stretch;margin:0;background:#fff;font-size:1.5cqw;line-height:1.5}#title span{display:flex;align-items:center;justify-content:center;padding:.4cqw 1cqw}
 #title .ky{flex-direction:column;color:#7a1020;width:12cqw}.ky b{font-size:2.8cqw;line-height:1}#title .ky>.month-name{display:block;padding:0;font-size:1.5cqw;line-height:1.2;white-space:nowrap}.en,.yr,.ml{font:bold 4cqw/1 Arial,'Noto Sans Malayalam',sans-serif;color:#fff}.en{background:#c8102e;flex:1}.yr{background:#2d2a7c}.ml{background:#5b1f7a;flex:1}.sk{width:20cqw;font-weight:700;white-space:nowrap}

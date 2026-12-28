@@ -1,6 +1,7 @@
 # Palakkunnu temple calendar
 Run locally: `python3 -m http.server`, then open http://localhost:8000
 Deploy: upload this folder to GitHub, then Settings → Pages → Deploy from a branch → main / root.
+Before each deployment, update the version in the footer of `index.html`. When changing `style.css`, also update its `?v=` value in `index.html` to avoid cached styles.
 
 ## Editing
 - `data/YEAR.json`: find a date such as "2027-03-16" and edit its fields.
