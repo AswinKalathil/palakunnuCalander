@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id), cache={};
 let years=[],data,m=0;
 const names=[...Array(12)].map((_,i)=>new Date(2026,i).toLocaleString('en',{month:'long'}));
-const SPECIAL_SECTIONS=[['special_days','വിശേഷ ദിവസങ്ങൾ'],['nearby_temple_special_days','ക്ഷേത്ര പരിസരക്ഷേത്രങ്ങളിലെ വിശേഷദിവസങ്ങൾ']];
+const SPECIAL_SECTIONS=[['nearby_temple_special_days','ക്ഷേത്ര പരിസരക്ഷേത്രങ്ങളിലെ വിശേഷദിവസങ്ങൾ'],['special_days','വിശേഷ ദിവസങ്ങൾ']];
 async function load(y){if(!cache[y]){const r=await fetch(`data/${y}.json?v=3`);if(!r.ok)throw Error();cache[y]=await r.json()}data=cache[y];$('year').value=y}
 const ML=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മെയ്','ജൂൺ','ജൂലായ്','ആഗസ്റ്റ്','സെപ്തംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'];
 const WK=[['ഞായർ','4.30–6 pm','3–4.30 pm'],['തിങ്കൾ','7.30–9 am','1.30–3 pm'],['ചൊവ്വ','3–4.30 pm','12–1.30 pm'],['ബുധൻ','12–1.30 pm','10.30–12 am'],['വ്യാഴം','1.30–3 pm','9–10.30 am'],['വെള്ളി','10.30–12 am','7.30–9 am'],['ശനി','9–10.30 am','6–7.30 am']];
