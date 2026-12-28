@@ -11,7 +11,8 @@ function render(){
  const M=data.months[m],D=Object.entries(M.days);$('month').value=m;$('msg').textContent='';
  const mm=[...new Set(D.map(([,d])=>d.malayalamMonth))].map(x=>MN[x]||x).join(' - ');
  const yy=[...new Set(D.map(([,d])=>d.malayalamYear))].join('-');
- $('title').innerHTML=`<span class="ky"><b>${yy}</b>${mm}</span><span class="en">${names[m].toUpperCase()}</span><span class="yr">${data.year}</span><span class="ml">${ML[m]}</span><span class="sk">${(data.headers||HD)[m].replace('|','<br>')}</span>`;
+ $('title').innerHTML=`<span class="ky"><b>${yy}</b><span class="month-name">${mm}</span></span><span class="en">${names[m].toUpperCase()}</span><span class="yr">${data.year}</span><span class="ml">${ML[m]}</span><span class="sk">${(data.headers||HD)[m].replace('|','<br>')}</span>`;
+ fitHeaderLabels();
  $('week').innerHTML=WK.map((w,i)=>`<div><b>${w[0]}</b><u>${EN[i]}</u><small>രാ. ${w[1]}<br>ഗു. ${w[2]}</small></div>`).join('');
  const first=new Date(data.year,m,1).getDay(),slots=Math.min(35,Math.ceil((first+D.length)/7)*7);
  const a=Array(slots).fill(null);D.forEach((e,i)=>a[(first+i)%slots]=e);
@@ -86,5 +87,12 @@ addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.cha
  const h=location.hash.match(/date=(\d{4}-\d\d-\d\d)/);if(h)open(h[1])
 }catch{$('msg').textContent='Calendar data did not load. Serve this folder over HTTP and reload.'}})();
 
-function fit(){const s=$('scroll'),M=document.querySelector('main'),w=s.clientWidth,W=Math.max(w,760),k=w/W;M.style.width=W+'px';M.style.transform=`scale(${k})`;s.style.height=M.offsetHeight*k+'px'}
+function fitHeaderLabels(){
+ document.querySelectorAll('#title .month-name,#title .sk').forEach(label=>{
+  let size=1.5;label.style.fontSize=`${size}cqw`;
+  while(label.scrollWidth>label.clientWidth&&size>.6){size=Math.max(.6,size-.05);label.style.fontSize=`${size}cqw`}
+ })
+}
+function fit(){const s=$('scroll'),M=document.querySelector('main'),w=s.clientWidth,W=Math.max(w,760),k=w/W;M.style.width=W+'px';M.style.transform=`scale(${k})`;s.style.height=M.offsetHeight*k+'px';fitHeaderLabels()}
 new ResizeObserver(fit).observe(document.querySelector('main'));addEventListener('resize',fit);
+if(document.fonts)document.fonts.ready.then(fitHeaderLabels);
