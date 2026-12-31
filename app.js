@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id), cache={};
-let years=[],data,m=0;
+let years=[],data,m=0,images={};
 const names=[...Array(12)].map((_,i)=>new Date(2026,i).toLocaleString('en',{month:'long'}));
 const SPECIAL_SECTIONS=[['nearby_temple_special_days','ക്ഷേത്ര പരിസരക്ഷേത്രങ്ങളിലെ വിശേഷദിവസങ്ങൾ'],['special_days','വിശേഷ ദിവസങ്ങൾ']];
 async function load(y){if(!cache[y]){const r=await fetch(`data/${y}.json?v=3`);if(!r.ok)throw Error();cache[y]=await r.json()}data=cache[y];$('year').value=y}
@@ -23,7 +23,7 @@ function render(){
   const top=d.yellow||d.festivals.some(f=>f.category!=='Observance'&&f.category!=='Public holiday'&&f.category!=='Other'&&f.category!=='Religious observance'),ev=d.festivals.map(f=>f.short||f.name).join('<br>');
   b.className=[d.festivals.some(f=>f.place)&&'place',d.nakshatra&&(d.nakshatra+', '+d.tithi).split(', ').length>3&&'full',d.red&&'red',d.yellow&&'yellow',top&&ev&&'top',k===t&&'today'].filter(Boolean).join(' ');
   b.innerHTML=`${d.moon?`<span class="moon">${d.moon}</span>`:''}${d.red&&dow?'<span class="bank">ബാങ്ക് അവധി</span>':''}${top?`<span class="ev">${ev}</span>`:''}<strong>${n}</strong><span class="over">${top?sat:ev||sat}</span>${d.malayalamDate===1?`<span class="start">${MN[d.malayalamMonth]||d.malayalamMonth}</span>`:''}<span class="low"><b>${d.malayalamDate}</b><span>${d.nakshatra?d.nakshatra.replace(', ','<br>')+'<br>'+d.tithi.replace(', ','<br>'):''}</span>${d.saka&&!d.nazhika?`<i class="sh">${d.saka}<br><em>${d.hijri??""}</em></i>`:''}${d.nazhika?`<i>${d.nazhika.join(' <br>').replaceAll(' · ',' <br>')}</i><i class="sh">${d.saka}<br><em>${d.hijri??""}</em></i>`:''}</span>`;
-  setCellBackground(b,d.bg);
+  setCellBackground(b,d.bg||images[k]?.bg);
   b.onclick=()=>open(k);return b}));
  $('mev').replaceChildren(...D.filter(([,d])=>d.festivals.length).map(([k,d])=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=`${+k.slice(8)} · ${d.festivals.map(f=>f.name).join(', ')}`;b.onclick=()=>open(k);li.append(b);return li}));
  renderSpecialDays();
@@ -76,7 +76,7 @@ async function open(k){
    const section=document.createElement('section'),heading=document.createElement('h3'),description=document.createElement('p');
    heading.textContent=title;description.textContent=text;section.append(heading,description);$('info').insertBefore(section,$('share'))
   }
-  addDateImage(d.image,k);
+  addDateImage(d.image||images[k]?.image,k);
  $('share').onclick=e=>navigator.clipboard.writeText(location.href).then(()=>e.target.textContent='Link copied');
  if(d.poster){const p=new Image();p.src=data.posters[d.poster];p.alt='Festival poster';p.style.width='100%';$('info').append(p)}
  history.replaceState(null,'','#date='+k);if(!$('dlg').open)$('dlg').showModal()
@@ -102,6 +102,7 @@ addEventListener('touchstart',e=>{swipe=e.touches.length===1&&(window.visualView
 addEventListener('touchcancel',()=>{swipe=null},{passive:true});
 addEventListener('touchend',e=>{if(!swipe||e.touches.length)return;const dx=e.changedTouches[0].clientX-swipe.x,dy=e.changedTouches[0].clientY-swipe.y;swipe=null;if(!$('dlg').open&&(window.visualViewport?.scale||1)<1.05&&Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))$(dx<0?'next':'prev').click()},{passive:true});
 (async()=>{try{
+ images=await(await fetch('data/images.json?v=2')).json();
  years=await(await fetch('data/years.json')).json();
  $('month').append(...names.map((n,i)=>new Option(n,i)));$('year').append(...years.map(y=>new Option(y,y)));
  await load(years.includes(new Date().getFullYear())?new Date().getFullYear():years.at(-1));const n=new Date();m=n.getFullYear()===data.year?n.getMonth():0;render();
